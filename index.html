@@ -264,9 +264,7 @@ const SOFT_STEPS = ['Thema eingrenzen & Fragestellung','Formalia & Bewertungskri
 const DEFAULT_TASKS = [
  {id:'d1', title:'Klausurtermin Business English bestätigen (22.01.?)', due:'2026-12-18', subj:'eng'},
  {id:'d2', title:'Hausarbeit Soft Skills abgeben', due:'2027-02-05', subj:'soft'},
- {id:'d3', title:'Altklausuren für KLR, Recht und EBWL besorgen (Mathe hast du schon)', due:'2026-12-11', subj:''},
- {id:'d4', title:'Klären: Welche Recht-Kapitel kommen dran (auch Handels-, Gesellschafts-, Arbeitsrecht?)', due:'2026-12-10', subj:'recht'},
- {id:'d5', title:'Klären: Mathe-Klausur nur Skript Teil 1 oder auch Teil 2 (Analysis)?', due:'2026-12-08', subj:'mathe'}
+ {id:'d3', title:'Altklausuren für KLR, Recht und EBWL besorgen (Mathe hast du schon)', due:'2026-12-11', subj:''}
 ];
 
 /* =====================================================================
@@ -517,7 +515,10 @@ function tasks(){
 const LZ_INDEX = [
  {id:'recht-01', subj:'recht', topic:'Recht, Rechtsnormen & Rechtsgebiete', added:'2026-12-02'},
  {id:'recht-02', subj:'recht', topic:'Das BGB: Grundgedanken, Aufbau & Normarten', added:'2026-12-02'},
- {id:'ebwl-abwl-01', subj:'ebwl', topic:'ABWL 1: BWL als Wissenschaft', added:'2026-12-02'}
+ {id:'ebwl-abwl-01', subj:'ebwl', topic:'ABWL 1: BWL als Wissenschaft', added:'2026-12-02'},
+ {id:'klr-01', subj:'klr', topic:'Rechnungswesen: Aufgaben, Teilgebiete & Grundbegriffe', added:'2026-12-02'},
+ {id:'ebwl-bf-01', subj:'ebwl', topic:'BF 1: Rechnungswesen, Buchführungspflicht & GoB', added:'2026-12-02'},
+ {id:'mathe-01', subj:'mathe', topic:'Eingangstest: Zahlenarten & Umformen', added:'2026-12-02'}
 ];
 const PASS = 0.8, QUIZ_LEN = 8;
 const topicOf = b => b.title.replace(/^Aufgaben: /,'');

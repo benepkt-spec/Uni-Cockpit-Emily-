@@ -1,0 +1,346 @@
+{
+"id": "mathe-01",
+"subj": "mathe",
+"topic": "Eingangstest: Zahlenarten & Umformen",
+"title": "Eingangstest: Zahlenarten & Umformen",
+"quelle": "Mathe-Skript Teil 1, S. 4–12 (Eingangstest nach Tietze, Zahlenarten, Fibonacci)",
+"kurz": "<p>Das Handwerkszeug für <b>jede</b> Mathe-Aufgabe der Klausur: <b>Zahlenmengen</b>, <b>Potenz-, Wurzel- und Logarithmusgesetze</b>, Brüche vereinfachen, und das Lösen von <b>linearen, quadratischen, Exponential-, Wurzel- und Betragsgleichungen</b> sowie <b>Ungleichungen</b>. Die Beispiele stammen direkt aus dem Eingangstest im Skript. Wer hier sicher ist, verliert später bei Zins-, Renten- und Kurvenaufgaben keine Punkte durch Umformfehler.</p>",
+"abschnitte": [
+{
+"h": "1. Zahlenarten",
+"html": "<div class='scroll'><table><tr><th>Menge</th><th>Was gehört dazu?</th><th>Beispiele</th></tr><tr><td><b>ℕ</b> natürliche Zahlen</td><td>Zum Abzählen (mit oder ohne 0)</td><td>1, 2, 3 …</td></tr><tr><td><b>ℤ</b> ganze Zahlen</td><td>ℕ plus negative Zahlen</td><td>… −2, −1, 0, 1 …</td></tr><tr><td><b>ℚ</b> rationale Zahlen</td><td>Als Bruch p/q zweier ganzer Zahlen darstellbar (q ≠ 0)</td><td>2/3, −7,25, 0,333…</td></tr><tr><td><b>ℝ</b> reelle Zahlen</td><td>ℚ plus <b>irrationale</b> Zahlen (nicht als Bruch darstellbar, unendlich und nicht periodisch)</td><td>√2, π, e</td></tr><tr><td><b>ℂ</b> komplexe Zahlen</td><td>a + b·i mit i² = −1</td><td>5 + 3i, 6,7i</td></tr></table></div><p><b>ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ</b>: Jede Menge steckt in der nächsten.</p><p><b>Gaußsche Zahlenebene:</b> z = x + y·i hat den Realteil x auf der waagrechten und den Imaginärteil y auf der senkrechten Achse. Konjugiert komplex: z* = x − y·i (Spiegelung an der x-Achse).</p><p><b>Fibonacci-Folge:</b> Jede Zahl ist die Summe der beiden Vorgänger: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34 … Brüche aufeinanderfolgender Fibonacci-Zahlen nähern sich dem <b>Goldenen Schnitt ≈ 0,618</b> (bzw. 1,618). Der Fixpunkt ist x = 1/(1 + x).</p>"
+},
+{
+"h": "2. Rechengesetze, die du blind können musst",
+"html": "<div class='scroll'><table><tr><th>Potenzen</th><th>Wurzeln</th><th>Logarithmen</th></tr><tr><td>aᵐ · aⁿ = aᵐ⁺ⁿ<br>aᵐ ÷ aⁿ = aᵐ⁻ⁿ<br>(aᵐ)ⁿ = aᵐ·ⁿ<br>a⁻ⁿ = 1/aⁿ<br>a⁰ = 1</td><td>ⁿ√a = a^(1/n)<br>ⁿ√(aᵐ) = a^(m/n)<br>√(a·b) = √a · √b</td><td>ln(a·b) = ln a + ln b<br>ln(a/b) = ln a − ln b<br><b>ln(aⁿ) = n · ln a</b><br>ln(eˣ) = x, e^(ln x) = x<br>lg = log₁₀</td></tr></table></div><p><b>Brüche</b>: Doppelbrüche durch Erweitern mit dem Hauptnenner auflösen. Beispiel: (1/x + 1/y) ÷ (1/x − 1/y), mit xy erweitert, ergibt <b>(y + x) ÷ (y − x)</b>.</p><p><b>Binomische Formeln</b> zum Kürzen erkennen: (a + b)², (a − b)², (a + b)(a − b) = a² − b².</p>"
+},
+{
+"h": "3. Gleichungen lösen: welcher Typ, welcher Trick?",
+"html": "<div class='scroll'><table><tr><th>Typ</th><th>Vorgehen</th><th>Beispiel aus dem Eingangstest</th></tr><tr><td><b>Linear / nach Variable auflösen</b></td><td>Alles mit der Variable auf eine Seite, dann teilen</td><td>z = x/(1 − xy) nach x: z − zxy = x → <b>x = z/(1 + zy)</b></td></tr><tr><td><b>Quadratisch</b></td><td>Auf Normalform x² + px + q = 0 bringen, dann <b>pq-Formel</b>: x = −p/2 ± √((p/2)² − q)</td><td>0,2z² − z = 2,8 → z² − 5z − 14 = 0 → <b>z = 7 oder z = −2</b></td></tr><tr><td><b>Exponentialgleichung</b></td><td>Potenz isolieren, dann <b>ln auf beiden Seiten</b></td><td>10 + 7·4ˣ = 780 → 4ˣ = 110 → x = ln 110 / ln 4 ≈ <b>3,39</b></td></tr><tr><td><b>e-Funktion</b></td><td>Isolieren, ln anwenden</td><td>6·e^(−0,4n) = 1,2 → e^(−0,4n) = 0,2 → n = ln 0,2 / (−0,4) ≈ <b>4,02</b></td></tr><tr><td><b>Substitution</b></td><td>Wiederkehrenden Ausdruck durch u ersetzen</td><td>y⁶ − 4,5y³ = −2, u = y³: u² − 4,5u + 2 = 0 → u = 4 oder 0,5 → <b>y ≈ 1,587 oder 0,794</b></td></tr><tr><td><b>Bruchgleichung</b></td><td>Definitionsmenge beachten, mit Hauptnenner multiplizieren</td><td>2/(x − 1) + 3/(x + 2) = 2 → 2x² − 3x − 5 = 0 → <b>x = 2,5 oder x = −1</b> (x ≠ 1, −2)</td></tr><tr><td><b>Betragsgleichung</b></td><td>Zwei Fälle: Inhalt positiv oder negativ</td><td>|2x + 5| = 7 → 2x + 5 = 7 oder 2x + 5 = −7 → <b>x = 1 oder x = −6</b></td></tr><tr><td><b>Potenzgleichung</b></td><td>Nicht durch x teilen, sondern ausklammern (sonst geht x = 0 verloren)</td><td>32x¹³ = 2x⁸ → 2x⁸(16x⁵ − 1) = 0 → <b>x = 0 oder x = 16^(−1/5) ≈ 0,574</b></td></tr><tr><td><b>Finanzmathe-Typ</b></td><td>qᵐ = 1,1ᵐ ersetzen, linear lösen, dann ln</td><td>24 = 96·1,1ᵐ − 15·(1,1ᵐ − 1)/0,1 → 1,1ᵐ = 7/3 → m = ln(7/3)/ln 1,1 ≈ <b>8,89</b></td></tr></table></div>"
+},
+{
+"h": "4. Ungleichungen",
+"html": "<p>Rechnen wie bei Gleichungen, <b>mit einer Ausnahme: Beim Multiplizieren oder Teilen durch eine negative Zahl dreht sich das Zeichen um.</b></p><p>Beispiel: −17x − 1,5 ≥ 5x + 284,5 → −22x ≥ 286 → ÷ (−22), Zeichen dreht sich: <b>x ≤ −13</b>.</p><p>Ergebnis als Lösungsmenge angeben: L = {x ∈ ℝ | x ≤ −13} bzw. L = (−∞; −13].</p>"
+},
+{
+"h": "5. Summenzeichen",
+"html": "<p>Σ von k = 1 bis n über aₖ heißt: Setze k = 1, 2, …, n ein und addiere.</p><p>Beispiel: Σ (k = 1 bis 4) von k² = 1 + 4 + 9 + 16 = 30.</p><p>Doppelsummen: erst die innere Summe für jedes feste k, dann die äußere.</p>"
+}
+],
+"beispiele": [
+{
+"h": "Exponentialgleichung Schritt für Schritt",
+"html": "10 + 7·4ˣ = 780<br>1) −10: 7·4ˣ = 770<br>2) ÷7: 4ˣ = 110<br>3) ln: x·ln 4 = ln 110<br>4) x = 4,7005 / 1,3863 ≈ <b>3,391</b><br>Probe: 4^3,391 ≈ 110 ✓"
+},
+{
+"h": "Wurzelgleichung",
+"html": "1 − 12/√(2y + 16) = 0,7 → 12/√(2y + 16) = 0,3 → √(2y + 16) = 40 → 2y + 16 = 1600 → <b>y = 792</b>"
+},
+{
+"h": "Logarithmus und Wurzel kombiniert",
+"html": "5 − ln √(x² + 1) = 3 → ln √(x² + 1) = 2 → √(x² + 1) = e² → x² + 1 = e⁴ ≈ 54,60 → <b>x ≈ ±7,32</b>"
+}
+],
+"tipps": [
+"In der Klausur ist ein <b>nicht programmierbarer Taschenrechner</b> erlaubt. Übe die ln-Taste und Klammern, zum Beispiel ln(110)/ln(4) mit Klammern eintippen.",
+"<b>Nie durch x teilen</b>, wenn x = 0 eine Lösung sein könnte. Stattdessen ausklammern.",
+"Bei Bruch-, Wurzel- und ln-Gleichungen immer die <b>Probe</b> machen bzw. die Definitionsmenge prüfen.",
+"Ungleichung: Bei ÷(negativ) das Zeichen umdrehen. Dieser Fehler kostet am häufigsten Punkte.",
+"Die Klausur verlangt einen erkennbaren Lösungsweg, also jeden Umformungsschritt hinschreiben."
+],
+"spick": [
+"ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ · irrational: √2, π, e · i² = −1",
+"Fibonacci: Summe der zwei Vorgänger · Goldener Schnitt ≈ 0,618",
+"aᵐ·aⁿ = aᵐ⁺ⁿ · (aᵐ)ⁿ = aᵐⁿ · a⁻ⁿ = 1/aⁿ · ⁿ√a = a^(1/n)",
+"ln(ab) = ln a + ln b · ln(a/b) = ln a − ln b · ln(aⁿ) = n·ln a",
+"pq-Formel: x = −p/2 ± √((p/2)² − q)",
+"aˣ = b → x = ln b / ln a",
+"Betrag: zwei Fälle (+ und −)",
+"Ungleichung: × oder ÷ mit negativer Zahl → Zeichen dreht sich",
+"Substitution u = y³ bei y⁶ und y³"
+],
+"vok": [
+{
+"b": "Rationale Zahl",
+"d": "Zahl, die sich als Bruch p/q zweier ganzer Zahlen schreiben lässt (q ≠ 0)"
+},
+{
+"b": "Irrationale Zahl",
+"d": "Reelle Zahl, die kein Bruch ist, z. B. √2, π"
+},
+{
+"b": "Imaginäre Einheit i",
+"d": "Zahl mit i² = −1"
+},
+{
+"b": "Konjugiert komplex",
+"d": "Zu z = x + yi gehört z* = x − yi"
+},
+{
+"b": "pq-Formel",
+"d": "Lösungsformel für x² + px + q = 0"
+},
+{
+"b": "Substitution",
+"d": "Ersetzen eines Ausdrucks durch eine neue Variable, um die Gleichung zu vereinfachen"
+},
+{
+"b": "Definitionsmenge",
+"d": "Alle Werte, die man einsetzen darf (z. B. kein Nenner = 0)"
+},
+{
+"b": "Lösungsmenge L",
+"d": "Alle Werte, die die Gleichung oder Ungleichung erfüllen"
+},
+{
+"b": "Summenzeichen Σ",
+"d": "Kurzschreibweise für das Addieren vieler Glieder aₖ"
+},
+{
+"b": "Goldener Schnitt",
+"d": "Teilungsverhältnis ≈ 0,618 : 1, Grenzwert der Fibonacci-Brüche"
+}
+],
+"quiz": [
+{
+"id": "q1",
+"q": "Zu welcher kleinsten Zahlenmenge gehört √2?",
+"o": [
+"ℝ (irrationale reelle Zahl)",
+"ℚ",
+"ℤ",
+"ℂ, aber nicht ℝ"
+],
+"a": 0,
+"why": "√2 = 1,41421356… lässt sich nicht als Bruch zweier ganzer Zahlen schreiben (unendlich, nicht periodisch). Also ist sie irrational und gehört zu ℝ, aber nicht zu ℚ.",
+"no": [
+"",
+"ℚ enthält nur Brüche p/q. √2 ist kein Bruch.",
+"ℤ enthält nur ganze Zahlen.",
+"√2 ist reell. ℂ enthält zwar ℝ, ist aber nicht die kleinste passende Menge."
+],
+"ex": "Die Diagonale eines Quadrats mit Seite 1 ist √2 lang.",
+"merk": "Irrational = unendlich und ohne Muster: √2, π, e."
+},
+{
+"id": "q2",
+"q": "Löse: 10 + 7·4ˣ = 780",
+"o": [
+"x ≈ 3,39",
+"x ≈ 110",
+"x ≈ 27,5",
+"x ≈ 2,04"
+],
+"a": 0,
+"why": "10 abziehen ergibt 7·4ˣ = 770, durch 7 teilen ergibt 4ˣ = 110. Dann ln auf beiden Seiten: x = ln 110 / ln 4 = 4,7005 / 1,3863 ≈ 3,39.",
+"no": [
+"",
+"110 ist der Wert von 4ˣ, nicht x selbst.",
+"110 ÷ 4 = 27,5: Durch 4 teilen ist bei einer Potenz falsch, du brauchst den Logarithmus.",
+"2,04 ist nur lg 110. Du musst noch durch lg 4 teilen (bzw. ln 110 / ln 4 rechnen)."
+],
+"ex": "Ähnlich: 2ˣ = 32 → x = ln 32 / ln 2 = 5.",
+"merk": "aˣ = b → x = ln b / ln a."
+},
+{
+"id": "q3",
+"q": "Was ist die Lösungsmenge von −17x − 1,5 ≥ 5x + 284,5?",
+"o": [
+"x ≤ −13",
+"x ≥ −13",
+"x ≤ 13",
+"x ≥ 13"
+],
+"a": 0,
+"why": "−17x − 5x ≥ 284,5 + 1,5 → −22x ≥ 286. Beim Teilen durch −22 dreht sich das Zeichen um: x ≤ −13.",
+"no": [
+"",
+"Hier wurde vergessen, das Zeichen beim Teilen durch eine negative Zahl umzudrehen.",
+"Vorzeichenfehler: 286 ÷ (−22) = −13, nicht 13.",
+"Zwei Fehler: falsches Vorzeichen und Zeichen nicht gedreht."
+],
+"ex": "Probe mit x = −14: links 236,5, rechts 214,5, also ≥ ✓.",
+"merk": "Mal oder geteilt durch Minus: Zeichen dreht sich."
+},
+{
+"id": "q4",
+"q": "Löse: |2x + 5| = 7",
+"o": [
+"x = 1 oder x = −6",
+"x = 1",
+"x = −1 oder x = 6",
+"x = 6"
+],
+"a": 0,
+"why": "Fall 1: 2x + 5 = 7 → x = 1. Fall 2: 2x + 5 = −7 → 2x = −12 → x = −6.",
+"no": [
+"",
+"Der zweite Fall (Inhalt negativ) fehlt.",
+"Vorzeichenfehler in beiden Fällen.",
+"Das ergibt sich aus keinem der beiden Fälle."
+],
+"ex": "Probe: |2·(−6) + 5| = |−7| = 7 ✓.",
+"merk": "Betrag = zwei Fälle, plus und minus."
+},
+{
+"id": "q5",
+"q": "Welche Lösungen hat 0,2z² − z = 2,8?",
+"o": [
+"z = 7 oder z = −2",
+"z = −7 oder z = 2",
+"z = 14",
+"z = 5 oder z = −14"
+],
+"a": 0,
+"why": "Alles mal 5: z² − 5z = 14 → z² − 5z − 14 = 0. pq-Formel mit p = −5, q = −14: z = 2,5 ± √(6,25 + 14) = 2,5 ± 4,5, also z = 7 oder z = −2.",
+"no": [
+"",
+"Vorzeichen vertauscht: −p/2 = +2,5.",
+"Die 14 ist nur das q, keine Lösung.",
+"p und q wurden verwechselt."
+],
+"ex": "Probe: 0,2·49 − 7 = 9,8 − 7 = 2,8 ✓.",
+"merk": "Erst Normalform (x² allein), dann pq-Formel."
+},
+{
+"id": "q6",
+"q": "Vereinfache: (1/x + 1/y) ÷ (1/x − 1/y)",
+"o": [
+"(y + x) ÷ (y − x)",
+"(x + y) ÷ (x − y)",
+"1",
+"x·y"
+],
+"a": 0,
+"why": "Zähler und Nenner mit xy erweitern: (y + x) ÷ (y − x).",
+"no": [
+"",
+"Achtung: 1/x·xy = y und 1/y·xy = x. Im Nenner steht also y − x, nicht x − y.",
+"Man darf die Brüche nicht einfach wegkürzen.",
+"Das ist nur der Erweiterungsfaktor, nicht das Ergebnis."
+],
+"ex": "Mit x = 2, y = 3: (0,5 + 0,333)/(0,5 − 0,333) = 0,833/0,167 = 5 und (3 + 2)/(3 − 2) = 5 ✓.",
+"merk": "Doppelbruch: mit dem Hauptnenner aller kleinen Brüche erweitern."
+},
+{
+"id": "q7",
+"q": "Welche Regel ist FALSCH?",
+"o": [
+"ln(a + b) = ln a + ln b",
+"ln(a·b) = ln a + ln b",
+"ln(aⁿ) = n·ln a",
+"ln(a/b) = ln a − ln b"
+],
+"a": 0,
+"why": "Für Summen gibt es kein Logarithmusgesetz. ln(a + b) lässt sich nicht zerlegen. Nur Produkte werden zu Summen.",
+"no": [
+"",
+"Das ist richtig: Produkt wird zur Summe.",
+"Das ist richtig und die wichtigste Regel für Exponentialgleichungen.",
+"Das ist richtig: Quotient wird zur Differenz."
+],
+"ex": "ln(2 + 3) = ln 5 ≈ 1,609, aber ln 2 + ln 3 = ln 6 ≈ 1,792.",
+"merk": "ln macht aus mal plus, aus Hochzahl mal, aber aus plus nichts."
+},
+{
+"id": "q8",
+"q": "Löse 32x¹³ = 2x⁸ vollständig.",
+"o": [
+"x = 0 oder x = 16^(−1/5) ≈ 0,574",
+"Nur x ≈ 0,574",
+"x = 16",
+"x = 0,5"
+],
+"a": 0,
+"why": "Ausklammern: 2x⁸(16x⁵ − 1) = 0. Entweder x⁸ = 0, also x = 0, oder x⁵ = 1/16, also x = 16^(−1/5) ≈ 0,574.",
+"no": [
+"",
+"Wer durch x⁸ teilt, verliert die Lösung x = 0.",
+"Das ist 32 ÷ 2, aber nicht x.",
+"0,5⁵ = 0,03125 ≠ 1/16 = 0,0625."
+],
+"ex": "Merke das Muster von x² = x: Die Lösungen sind 0 und 1, nicht nur 1.",
+"merk": "Nicht durch x teilen, ausklammern!"
+},
+{
+"id": "q9",
+"q": "Welche Zahl folgt in der Fibonacci-Folge 0, 1, 1, 2, 3, 5, 8, 13, 21, …?",
+"o": [
+"34",
+"29",
+"42",
+"26"
+],
+"a": 0,
+"why": "Jede Fibonacci-Zahl ist die Summe der beiden Vorgänger: 13 + 21 = 34.",
+"no": [
+"",
+"21 + 8 = 29: Dabei wurde der falsche Vorgänger genommen.",
+"21·2 = 42: Verdoppeln ist nicht die Regel.",
+"13·2 = 26: Auch das ist nicht die Regel."
+],
+"ex": "Danach folgen 55, 89, 144 …",
+"merk": "Fibonacci: die letzten zwei addieren."
+},
+{
+"id": "q10",
+"q": "Löse 6·e^(−0,4n) = 1,2.",
+"o": [
+"n ≈ 4,02",
+"n ≈ −4,02",
+"n ≈ 0,46",
+"n = 0,2"
+],
+"a": 0,
+"why": "Durch 6 teilen: e^(−0,4n) = 0,2. Dann ln: −0,4n = ln 0,2 ≈ −1,609, also n = −1,609 / (−0,4) ≈ 4,02.",
+"no": [
+"",
+"Das Minus kürzt sich weg, weil ln 0,2 negativ ist.",
+"Wurde 0,2 ÷ (−0,4) statt ln 0,2 ÷ (−0,4) gerechnet? Der ln fehlt.",
+"0,2 ist der Wert von e^(−0,4n), nicht n."
+],
+"ex": "Solche Gleichungen kommen bei stetiger Verzinsung und Abnahmeprozessen vor.",
+"merk": "e-Funktion isolieren, dann ln."
+},
+{
+"id": "q11",
+"q": "Was ist 2⁻³?",
+"o": [
+"1/8",
+"−8",
+"−6",
+"8"
+],
+"a": 0,
+"why": "Eine negative Hochzahl bedeutet Kehrwert: 2⁻³ = 1/2³ = 1/8.",
+"no": [
+"",
+"Die negative Hochzahl macht das Ergebnis nicht negativ.",
+"2·(−3) wäre Multiplikation, nicht Potenz.",
+"2³ = 8, das Minus fehlt dann."
+],
+"ex": "10⁻² = 1/100 = 0,01.",
+"merk": "Minus oben = Kehrwert unten."
+},
+{
+"id": "q12",
+"q": "Was gilt für i (imaginäre Einheit)?",
+"o": [
+"i² = −1",
+"i² = 1",
+"i = −1",
+"i = √1"
+],
+"a": 0,
+"why": "Die imaginäre Einheit ist so definiert, dass i² = −1 gilt. Damit kann man Wurzeln aus negativen Zahlen ziehen, z. B. √(−4) = 2i.",
+"no": [
+"",
+"Das gilt für 1 und −1, aber nicht für i.",
+"−1 ist eine reelle Zahl, i nicht.",
+"√1 = 1 ist reell."
+],
+"ex": "z = 3 + 2i liegt in der Gaußschen Zahlenebene bei Realteil 3 und Imaginärteil 2.",
+"merk": "i² = −1, deshalb gibt es ℂ."
+}
+]
+}
