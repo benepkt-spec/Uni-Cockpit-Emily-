@@ -129,6 +129,46 @@ nav.bot button.on{color:var(--acc)}
 ol.steps{padding-left:20px;margin:6px 0;color:var(--tx2);font-size:14px}
 ol.steps li{margin-bottom:4px}
 .hide{display:none!important}
+/* Lernzettel */
+.lz{max-width:820px;margin:0 auto}
+.lz .card{margin-bottom:12px}
+.lz h3{font-size:16px;margin:0 0 8px}
+.lz .body{font-size:15px;line-height:1.55}
+.lz .body p{margin:0 0 8px}
+.lz .body ul{margin:4px 0 8px;padding-left:20px}
+.lz .body li{margin-bottom:4px}
+.lz .body table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 8px}
+.lz .body th,.lz .body td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+.lz .body th{color:var(--tx2);font-weight:600;font-size:13px}
+.lz .body .scroll{overflow-x:auto}
+.lz .body b{color:#fff}
+.lz-head{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}
+.spick{border:1px dashed var(--c);background:color-mix(in srgb,var(--c) 8%,transparent)}
+.spick ul{margin:0;padding-left:18px;font-size:14px}
+.spick li{margin-bottom:5px}
+.tipp{border-left:3px solid var(--warn)}
+.vok{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.vok:last-child{border-bottom:0}
+.vok b{min-width:38%;flex:none}
+.lzbtn{position:sticky;bottom:calc(var(--nav) + env(safe-area-inset-bottom) + 8px);z-index:5}
+.lzbtn .btn{width:100%;padding:13px;font-size:16px}
+.lzlink{font-size:11px;padding:2px 7px;border-radius:6px;border:1px solid var(--line);color:var(--tx2);margin-left:6px}
+.lzlink.ok{color:var(--ok);border-color:rgba(62,207,142,.4)}
+.wk{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.wk:last-child{border-bottom:0}
+/* Test */
+.q{font-size:17px;font-weight:600;margin:6px 0 14px;line-height:1.4}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg2);border-radius:12px;padding:12px 14px;margin-bottom:9px;font-size:15px;line-height:1.4;min-height:48px}
+.opt.right{border-color:var(--ok);background:rgba(62,207,142,.12)}
+.opt.wrong{border-color:var(--bad);background:rgba(255,107,129,.12)}
+.opt:disabled{color:var(--tx);opacity:1;cursor:default}
+.fb{border-radius:12px;padding:12px 14px;margin:8px 0 12px;background:var(--bg2);border:1px solid var(--line);font-size:14.5px;line-height:1.5}
+.fb h4{margin:0 0 4px;font-size:13px;color:var(--tx2);text-transform:uppercase;letter-spacing:.05em}
+.fb + .fb{margin-top:-4px}
+.merk{border-color:rgba(122,162,255,.45);background:rgba(122,162,255,.09)}
+.qprog{height:5px;background:var(--bg2);border-radius:4px;overflow:hidden;margin:2px 0 8px}
+.qprog i{display:block;height:100%;background:var(--acc)}
+.score{font-size:44px;font-weight:700;text-align:center;margin:10px 0 2px}
 </style>
 </head>
 <body>
@@ -190,10 +230,10 @@ const LECTURES = [
 
 const EXAMS = [
  {subj:'klr',   date:'2027-01-11', time:'11:30', form:'Klausur (schriftlich)'},
- {subj:'recht', date:'2027-01-15', time:'',      form:'Klausur (schriftlich)'},
- {subj:'ebwl',  date:'2027-01-19', time:'',      form:'Online-Klausur in OLAT', note:'ABWL und Buchführung zu gleichen Teilen'},
+ {subj:'recht', date:'2027-01-15', time:'',      form:'Klausur', note:'Laut Skript: E-Klausur'},
+ {subj:'ebwl',  date:'2027-01-19', time:'',      form:'Online-Klausur in OLAT', note:'120 min · je 50 Punkte ABWL und Buchführung · bestanden ab 50 von 100 · ABWL: 25 P. Wissen (Multiple Choice, Lückentext), 25 P. Anwenden (offene Fragen, Rechnungen)'},
  {subj:'eng',   date:'2027-01-22', time:'',      form:'Klausur', unsure:true},
- {subj:'mathe', date:'2027-01-25', time:'',      form:'Klausur (schriftlich)'}
+ {subj:'mathe', date:'2027-01-25', time:'',      form:'Klausur (schriftlich)', note:'Laut Altklausuren: 60 min, nicht programmierbarer Taschenrechner, Aufgaben frei wählbar (100 von 130 Punkten), Formelsammlung dabei'}
 ];
 const OTHER_EXAMS = [
  {subj:'soft', date:'2027-02-05', form:'Hausarbeit – Abgabe', note:'Bewusst erst nach der letzten Klausur eingeplant'},
@@ -211,21 +251,22 @@ const PLAN_END   = '2027-02-04';
 const BLOCK_MIN  = 45;
 const PLAN_VERSION = 1;
 
-// Vorläufige Themen – werden durch deine Lernzettel ersetzt
+// Themen aus deinen Skripten (Reihenfolge wie in der Vorlesung). "!" = schweres Thema, bekommt einen Vertiefen-Block.
 const TOPICS = {
- klr:['Grundbegriffe: Kosten, Aufwand, Leistung, Ertrag','Abgrenzungsrechnung','Kostenartenrechnung','Kalkulatorische Kosten (AfA, Zinsen, Wagnisse)','Kostenstellenrechnung & BAB','Innerbetriebliche Leistungsverrechnung','Zuschlagskalkulation','Divisions- & Äquivalenzziffernkalkulation','Kostenträgerzeitrechnung','Teilkostenrechnung & Deckungsbeitrag','Break-even-Analyse','Make-or-buy & Engpassplanung','Plankostenrechnung & Abweichungen'],
- recht:['Rechtsquellen & Aufbau des BGB','Rechts- und Geschäftsfähigkeit','Willenserklärung','Vertragsschluss: Angebot & Annahme','AGB','Stellvertretung & Vollmacht','Anfechtung & Nichtigkeit','Schuldverhältnis & Leistungsstörungen','Kaufvertrag & Mängelrechte','Werk- und Dienstvertrag','Eigentum & Übereignung','Kaufmann, HGB & Prokura','Gutachtenstil: Falltraining'],
- ebwl:['ABWL: Wirtschaften & ökonomisches Prinzip','BF: Inventur, Inventar, Bilanz','ABWL: Unternehmensziele & Kennzahlen','BF: Bestandskonten & Buchungssatz','ABWL: Rechtsformen','BF: Erfolgskonten & GuV','ABWL: Standortwahl','BF: Umsatzsteuer','ABWL: Organisation & Führung','BF: Warenbuchungen','ABWL: Beschaffung, Produktion, Absatz','BF: Abschreibungen','ABWL: Investition & Finanzierung','BF: Abschluss & Kontenrahmen'],
- eng:['Company & roles vocabulary','Meetings & useful phrases','Formal e-mails','Presentations','Telephoning & negotiating','Grammar review: tenses','Reading comprehension'],
- mathe:['Termumformung, Gleichungen, Ungleichungen','Funktionen: linear, quadratisch','Exponential- & Logarithmusfunktionen','Ökonomische Funktionen (Kosten, Erlös, Gewinn)','Ableitungsregeln','Kurvendiskussion & Optimierung','Grenzfunktionen & Elastizitäten','Funktionen mehrerer Variablen & Lagrange','Folgen & Reihen','Finanzmathematik: Zins & Rente','Tilgungsrechnung','Matrizen','Lineare Gleichungssysteme (Gauß)','Integralrechnung']
+ klr:['Rechnungswesen: Aufgaben, Teilgebiete & Grundbegriffe','Kostenbegriffe: Einzel-/Gemeinkosten, fix/variabel','Leistung & Teilbereiche der KLR','Kostenartenrechnung: Material-, Personal- & Fremdkosten','!Kalkulatorische Abschreibungen & Zinsen','Kalkulatorische Wagnisse, Unternehmerlohn & Miete','!Kostenstellenrechnung & BAB','!Innerbetriebliche Leistungsverrechnung & Kalkulationssätze','Divisionskalkulation & Äquivalenzziffern','!Zuschlagskalkulation (summarisch & differenzierend)','Maschinenstundensatz & Kuppelproduktion','Kostenträgerzeitrechnung: GKV & UKV','Voll- vs. Teilkosten & einstufige DB-Rechnung','Mehrstufige Deckungsbeitragsrechnung','!Gewinnschwelle (Break-even)','Optimales Produktionsprogramm & Preisgrenzen'],
+ recht:['Recht, Rechtsnormen & Rechtsgebiete','Das BGB: Grundgedanken, Aufbau & Normarten','Rechtsanwendung & Auslegung','!Juristische Arbeitstechnik: Gutachtenstil','Rechtssubjekte, Rechte & Rechtsobjekte','!Rechtsgeschäft & Willenserklärung','!Vertragsschluss: Angebot & Annahme','!Geschäftsfähigkeit','Form, Gesetzesverstoß & Sittenwidrigkeit','!Willensmängel & Anfechtung','Bedingungen, Fristen & Termine','!Stellvertretung','Schuldverhältnis & Erlöschen','Schadensersatz: § 280 BGB','!Leistungsstörungen','Dritte & Mehrheiten im Schuldverhältnis','!Kaufvertrag & Mängelrechte','Werkvertrag & weitere Vertragstypen','Bereicherungsrecht & unerlaubte Handlung','Handelsrecht: Kaufmann & Firma','Prokura & Handlungsvollmacht','Handelsgeschäfte & Handelskauf','Personengesellschaften: GbR, OHG, KG','Kapitalgesellschaften: GmbH, GmbH & Co. KG, AG','Arbeitsrecht: Grundlagen & Arbeitsvertrag','Arbeitsrecht: Pflichten & Beendigung'],
+ ebwl:['ABWL 1: BWL als Wissenschaft','BF 1: Rechnungswesen, Buchführungspflicht & GoB','ABWL 2: Unternehmensgründung','BF 2: Doppelte Buchführung & Bilanz in Konten','ABWL 3: Rechtsformen','BF 3: Grundbegriffe & Rechengrößen','ABWL 4: Zwischenbetriebliche Verbindungen','BF 4: Aufbau von Bilanz und GuV','ABWL 5: F&E und Innovationsmanagement','!BF 5: Erfolgsneutrale Buchungen','ABWL 6: Einkauf & Supply-Chain-Management','!BF 6: Eigenkapital- & Erfolgskonten, GuV-Abschluss','ABWL 7: Logistik','!BF 7: Umsatz- und Vorsteuer','ABWL 8: Produktion','BF 8: Preisnachlässe, Bezugs- & Vertriebskosten','ABWL 9: Marketing & Vertrieb','BF 9: Bestandsveränderungen','ABWL 10: Finanzen','BF 10: Personalbuchungen (Lohn & Gehalt)','ABWL 11: Human Resources','BF 11: Anzahlungen','ABWL 12: Sustainability','!BF 12: Rechnungsabgrenzung (ARAP/PRAP)'],
+ eng:['Grammar: tenses','Grammar: conditionals & passive','Business vocabulary: company & roles','Meetings & useful phrases','Formal e-mails','Presentations','Telephoning & negotiating','Reading comprehension'],
+ mathe:['Eingangstest: Zahlenarten & Umformen','Folgen & Reihen','Vollständige Induktion','Zeitreihen, Trends & exponentielle Glättung','Regression & Korrelation','!Zinsrechnung','!Rentenrechnung','Tilgungs- & Investitionsrechnung','Gleichungen lösen','Vektoren & Matrizen','!Lineare Gleichungssysteme, Determinanten & Cramer','!Lineare Optimierung: grafisch & Simplex','Wahrscheinlichkeit: Venn & Baumdiagramme','Statistik: Lage-, Streuungsmaße & Boxplots','Funktionen, Umkehrfunktion & ökonomische Funktionen','!Ableitungen & Ableitungsregeln','!Extremwerte, Kurvendiskussion & Newton-Verfahren','Grenzfunktion & Elastizität','!Integralrechnung','Konsumenten- & Produzentenrente','Funktionen mehrerer Veränderlicher']
 };
-const HARD = {recht:1, mathe:1};
 const SOFT_STEPS = ['Thema eingrenzen & Fragestellung','Formalia & Bewertungskriterien klären','Literaturrecherche','Literaturrecherche & Exzerpte','Gliederung erstellen','Einleitung schreiben','Hauptteil: Kapitel 1','Hauptteil: Kapitel 1','Hauptteil: Kapitel 2','Hauptteil: Kapitel 2','Hauptteil: Kapitel 3','Hauptteil: Kapitel 3','Fazit schreiben','Roten Faden prüfen','Überarbeiten','Überarbeiten','Quellen & Zitate prüfen','Formatierung & Verzeichnisse','Korrekturlesen','Korrekturlesen & Feinschliff','Abgabe vorbereiten'];
 
 const DEFAULT_TASKS = [
  {id:'d1', title:'Klausurtermin Business English bestätigen (22.01.?)', due:'2026-12-18', subj:'eng'},
  {id:'d2', title:'Hausarbeit Soft Skills abgeben', due:'2027-02-05', subj:'soft'},
- {id:'d3', title:'Altklausuren für KLR, Recht, EBWL, Mathe besorgen', due:'2026-12-11', subj:''}
+ {id:'d3', title:'Altklausuren für KLR, Recht und EBWL besorgen (Mathe hast du schon)', due:'2026-12-11', subj:''},
+ {id:'d4', title:'Klären: Welche Recht-Kapitel kommen dran (auch Handels-, Gesellschafts-, Arbeitsrecht?)', due:'2026-12-10', subj:'recht'},
+ {id:'d5', title:'Klären: Mathe-Klausur nur Skript Teil 1 oder auch Teil 2 (Analysis)?', due:'2026-12-08', subj:'mathe'}
 ];
 
 /* =====================================================================
@@ -330,11 +371,14 @@ function buildPlan(){
   return blocks;
 }
 function blockTitles(s, N){
-  const T = TOPICS[s];
-  const learn = []; T.forEach(t => { learn.push({k:'Lernen', t}); if (HARD[s]) learn.push({k:'Vertiefen', t}); });
-  const fin = s==='eng'
-    ? [{k:'Probeklausur', t:'Probeklausur unter Zeitdruck'},{k:'Wiederholen', t:'Fehler & Vokabeln wiederholen'},{k:'Generalprobe', t:'Spickzettel durchgehen'}]
-    : [{k:'Altklausur', t:'Altklausur 1 unter Zeitdruck'},{k:'Wiederholen', t:'Fehler aus Altklausur 1 nacharbeiten'},{k:'Altklausur', t:'Altklausur 2 unter Zeitdruck'},{k:'Wiederholen', t:'Fehler nacharbeiten'},{k:'Wiederholen', t:'Schwache Themen gezielt wiederholen'},{k:'Generalprobe', t:'Spickzettel & Merksätze, früh schlafen'}];
+  const T = TOPICS[s].map(x=>x.replace(/^!/,''));
+  const learn = []; TOPICS[s].forEach(raw => { const t = raw.replace(/^!/,''); learn.push({k:'Lernen', t}); if (raw[0]==='!') learn.push({k:'Vertiefen', t}); });
+  const FIN = {
+    eng: [{k:'Probeklausur', t:'Probeklausur unter Zeitdruck'},{k:'Wiederholen', t:'Fehler & Vokabeln wiederholen'},{k:'Generalprobe', t:'Spickzettel durchgehen'}],
+    ebwl:[{k:'Altklausur', t:'OLAT-Probeklausur ABWL + Buchführung (120 min)'},{k:'Wiederholen', t:'Fehler aus der Probeklausur nacharbeiten'},{k:'Altklausur', t:'Buchungssätze-Training unter Zeitdruck'},{k:'Wiederholen', t:'ABWL-Begriffe: Multiple Choice & Lückentexte'},{k:'Wiederholen', t:'Schwache Themen gezielt wiederholen'},{k:'Generalprobe', t:'Spickzettel & Merksätze, früh schlafen'}],
+    mathe:[{k:'Altklausur', t:'Altklausur WS 23/24 (60 min)'},{k:'Wiederholen', t:'Fehler aus Altklausur WS 23/24 nacharbeiten'},{k:'Altklausur', t:'Altklausur SS 24/25 (60 min)'},{k:'Wiederholen', t:'Fehler nacharbeiten & Formelsammlung prüfen'},{k:'Altklausur', t:'Probeklausur unter Zeitdruck'},{k:'Generalprobe', t:'Spickzettel & Taschenrechner checken, früh schlafen'}]
+  };
+  const fin = FIN[s] || [{k:'Altklausur', t:'Altklausur 1 unter Zeitdruck'},{k:'Wiederholen', t:'Fehler aus Altklausur 1 nacharbeiten'},{k:'Altklausur', t:'Altklausur 2 unter Zeitdruck'},{k:'Wiederholen', t:'Fehler nacharbeiten'},{k:'Wiederholen', t:'Schwache Themen gezielt wiederholen'},{k:'Generalprobe', t:'Spickzettel & Merksätze, früh schlafen'}];
   let L = learn.slice(), F = fin.slice();
   if (L.length + F.length > N) { // kürzen: erst Vertiefen, dann Abschluss
     while (L.length + F.length > N && L.some(x=>x.k==='Vertiefen')) L.splice(L.map(x=>x.k).lastIndexOf('Vertiefen'),1);
@@ -467,6 +511,106 @@ function tasks(){
 }
 
 /* =====================================================================
+   LERNZETTEL & LEKTIONSTESTS
+   Inhalte liegen in lernzettel/<id>.json, hier nur das Verzeichnis.
+   ===================================================================== */
+const LZ_INDEX = [
+ {id:'recht-01', subj:'recht', topic:'Recht, Rechtsnormen & Rechtsgebiete', added:'2026-12-02'},
+ {id:'recht-02', subj:'recht', topic:'Das BGB: Grundgedanken, Aufbau & Normarten', added:'2026-12-02'},
+ {id:'ebwl-abwl-01', subj:'ebwl', topic:'ABWL 1: BWL als Wissenschaft', added:'2026-12-02'}
+];
+const PASS = 0.8, QUIZ_LEN = 8;
+const topicOf = b => b.title.replace(/^Aufgaben: /,'');
+const lzFor = b => ['Lernen','Vertiefen','Üben'].includes(b.kind) ? LZ_INDEX.find(x=>x.subj===b.subj && x.topic===topicOf(b)) : null;
+const LZ_CACHE = {};
+async function loadLZ(id){
+  if (LZ_CACHE[id]) return LZ_CACHE[id];
+  const r = await fetch('lernzettel/'+id+'.json', {cache:'no-cache'});
+  if (!r.ok) throw new Error('Lernzettel nicht gefunden ('+r.status+')');
+  return (LZ_CACHE[id] = await r.json());
+}
+let LZ_OPEN = null;   // {id, blockId}
+function blockTap(id){
+  const b = blocks().find(x=>x.id===id), lz = lzFor(b);
+  if (lz) { LZ_OPEN = {id:lz.id, blockId:id}; go('lernen'); } else toggleBlock(id);
+}
+function chkTap(ev, id){
+  ev.stopPropagation();
+  const b = blocks().find(x=>x.id===id), lz = lzFor(b);
+  if (b.done || !lz) { toggleBlock(id); return; }
+  startQuiz(lz.id, id);
+}
+const quizRec = id => getRec('qz:'+id, null);
+
+/* Test */
+let QZ = null;
+const shuffle = a => { const r=a.slice(); for(let i=r.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [r[i],r[j]]=[r[j],r[i]]; } return r; };
+async function startQuiz(lzid, blockId){
+  let lz; try { lz = await loadLZ(lzid); } catch(e){ toast(e.message); return; }
+  const wrong = lz.quiz.filter(q=>getRec('wr:'+lzid+':'+q.id,false));
+  const rest = shuffle(lz.quiz.filter(q=>!wrong.includes(q)));
+  const qs = shuffle(wrong).concat(rest).slice(0, Math.min(QUIZ_LEN, lz.quiz.length));
+  QZ = {lz, lzid, blockId: blockId || nextBlockFor(lzid), qs: shuffle(qs).map(q=>({...q, order: shuffle(q.o.map((_,i)=>i))})), i:0, right:0, picked:null};
+  drawQuiz();
+}
+function nextBlockFor(lzid){
+  const meta = LZ_INDEX.find(x=>x.id===lzid);
+  const bs = blocks().filter(b=>!b.done && b.subj===meta.subj && topicOf(b)===meta.topic).sort((a,b)=>a.date<b.date?-1:1);
+  return bs.length ? bs[0].id : null;
+}
+function claudeLink(q, pickedIdx){
+  const s = SUBJECTS[QZ.lz.subj];
+  const txt = `Ich lerne für meine Klausur in ${s.name} (Thema: ${QZ.lz.title}). Erkläre mir bitte ausführlich, auf Deutsch und in der Du-Form, mit einem Alltagsbeispiel und einer Eselsbrücke:\n\nFrage: ${q.q}\nAntwortmöglichkeiten: ${q.o.map((o,i)=>String.fromCharCode(65+i)+') '+o).join(' | ')}\nRichtige Antwort: ${q.o[q.a]}\nIch hatte gewählt: ${q.o[pickedIdx]}\n\nWarum ist die richtige Antwort richtig, und warum sind die anderen falsch? Stell mir danach eine ähnliche Übungsfrage.`;
+  return 'https://claude.ai/new?q='+encodeURIComponent(txt);
+}
+function drawQuiz(){
+  const z = QZ; if (!z) return;
+  const s = SUBJECTS[z.lz.subj];
+  if (z.i >= z.qs.length) return drawQuizEnd();
+  const q = z.qs[z.i], done = z.picked!==null;
+  const opts = q.order.map(oi => {
+    let cls=''; if (done) { if (oi===q.a) cls='right'; else if (oi===z.picked) cls='wrong'; }
+    return `<button class="opt ${cls}" ${done?'disabled':''} onclick="pick(${oi})">${esc(q.o[oi])}</button>`;
+  }).join('');
+  let fb = '';
+  if (done) {
+    const ok = z.picked===q.a;
+    const others = q.order.filter(oi=>oi!==q.a && q.no && q.no[oi]).map(oi=>`<li><b>${esc(q.o[oi])}</b>: ${esc(q.no[oi])}</li>`).join('');
+    fb = `<div class="fb" style="border-color:${ok?'var(--ok)':'var(--bad)'}"><b style="color:${ok?'var(--ok)':'var(--bad)'}">${ok?'Richtig!':'Leider falsch.'}</b> ${ok?'':'Richtig ist: <b>'+esc(q.o[q.a])+'</b>'}</div>
+      <div class="fb"><h4>Warum richtig</h4>${esc(q.why)}</div>
+      ${others?`<div class="fb"><h4>Warum die anderen falsch sind</h4><ul style="margin:0;padding-left:18px">${others}</ul></div>`:''}
+      ${q.ex?`<div class="fb"><h4>Beispiel</h4>${esc(q.ex)}</div>`:''}
+      ${q.merk?`<div class="fb merk"><h4>Merksatz</h4>${esc(q.merk)}</div>`:''}
+      <div class="btns" style="margin-top:6px"><button class="btn pri" onclick="QZ.i++;QZ.picked=null;drawQuiz()">${z.i+1<z.qs.length?'Weiter':'Auswertung'}</button>
+      <a class="btn" href="${claudeLink(q, z.picked)}" target="_blank" rel="noopener">Mit Claude ausführlich erklären</a></div>`;
+  }
+  openSheet(`<div class="row"><span class="dot" style="background:${s.color}"></span><b class="sp small">${esc(z.lz.title)}</b><span class="tiny">${z.i+1}/${z.qs.length}</span><button class="btn sm ghost" onclick="quitQuiz()">✕</button></div>
+    <div class="qprog"><i style="width:${100*z.i/z.qs.length}%"></i></div><div class="q">${esc(q.q)}</div>${opts}${fb}`, true);
+  const sh = document.querySelector('.sheet'); if (sh && done) setTimeout(()=>{ const f=sh.querySelector('.fb'); if (f) f.scrollIntoView({behavior:'smooth', block:'nearest'}); }, 30);
+}
+function pick(oi){
+  const z = QZ, q = z.qs[z.i]; if (z.picked!==null) return;
+  z.picked = oi; const ok = oi===q.a; if (ok) z.right++;
+  setRec('wr:'+z.lzid+':'+q.id, !ok);
+  drawQuiz();
+}
+function quitQuiz(){ QZ=null; closeSheet(); render(); }
+function drawQuizEnd(){
+  const z = QZ, pct = z.right/z.qs.length, ok = pct >= PASS;
+  const prev = quizRec(z.lzid) || {};
+  setRec('qz:'+z.lzid, {best: Math.max(prev.best||0, Math.round(pct*100)), last: Math.round(pct*100), passedAt: ok ? today() : (prev.passedAt||null), n:(prev.n||0)+1});
+  let blockMsg = '';
+  if (ok && z.blockId) { setRec('b:'+z.blockId+':done', true); const b = BASE.find(x=>x.id===z.blockId); blockMsg = `Block „${esc(b.kind)}: ${esc(topicOf(b))}“ ist jetzt erledigt.`; }
+  const wrongN = z.qs.length - z.right;
+  openSheet(`<div class="score" style="color:${ok?'var(--ok)':'var(--warn)'}">${Math.round(pct*100)} %</div>
+    <p style="text-align:center;margin:0 0 6px"><b>${z.right} von ${z.qs.length} richtig</b></p>
+    <p class="small muted" style="text-align:center">${ok ? 'Bestanden! '+blockMsg : `Zum Bestehen brauchst du ${Math.ceil(PASS*z.qs.length)} richtige. Schau dir die Erklärungen nochmal an. Falsche Fragen kommen beim nächsten Versuch zuerst.`}</p>
+    <div class="btns" style="justify-content:center;margin-top:12px">${ok?'':`<button class="btn pri" onclick="startQuiz('${z.lzid}','${z.blockId||''}')">Nochmal versuchen</button>`}
+    <button class="btn ${ok?'pri':''}" onclick="quitQuiz()">${ok?'Fertig':'Zurück zum Lernzettel'}</button></div>
+    ${wrongN&&ok?`<p class="tiny" style="text-align:center;margin-top:10px">${wrongN} ${wrongN===1?'Frage':'Fragen'} merke ich mir für die Wiederholung.</p>`:''}`, true);
+}
+
+/* =====================================================================
    UI
    ===================================================================== */
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -474,7 +618,8 @@ const C = s => (SUBJECTS[s]||{}).color || 'var(--tx3)';
 const VIEWS = {
   heute:{t:'Heute', ic:'<path d="M12 3v2M12 19v2M5 12H3M21 12h-2M6.3 6.3 4.9 4.9M19.1 19.1l-1.4-1.4M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/><circle cx="12" cy="12" r="4"/>'},
   plan:{t:'Lernplan', ic:'<path d="M8 6h13M8 12h13M8 18h13"/><path d="m3 6 1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2"/>'},
-  woche:{t:'Stundenplan', ic:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/>'},
+  lernen:{t:'Lernen', ic:'<path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5v-2z"/><path d="M8 7h7M8 11h5"/>'},
+  woche:{t:'Woche', ic:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/>'},
   pruef:{t:'Prüfungen', ic:'<path d="M4 21V4h11l-1 4 6 0-2 6H8"/><path d="M4 4v17"/>'},
   mehr:{t:'Mehr', ic:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/>'}
 };
@@ -485,15 +630,17 @@ function go(v){ VIEW=v; history.replaceState(null,'','#'+v); render(); window.sc
 
 function drawNav(){
   document.getElementById('nav').innerHTML = Object.entries(VIEWS).map(([k,v]) =>
-    `<button class="${k===VIEW?'on':''}" onclick="go('${k}')" aria-label="${v.t}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${v.ic}</svg>${v.t}</button>`).join('');
+    `<button class="${k===VIEW?'on':''}" onclick="LZ_OPEN=null;go('${k}')" aria-label="${v.t}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${v.ic}</svg>${v.t}</button>`).join('');
 }
 function blockHTML(b, opts={}){
   const over = !b.done && b.date < today();
   const meta = [SUBJECTS[b.subj].short, b.kind, BLOCK_MIN+' min'];
   if (opts.showDate || over) meta.push(fmtShort(b.date));
   if (b.moved && !over) meta.push('verschoben');
-  return `<button class="blk ${b.done?'done':''} ${over?'over':''}" style="--c:${C(b.subj)}" onclick="toggleBlock('${b.id}')" aria-pressed="${b.done}">
-    <span class="chk">${b.done?'✓':''}</span><span class="sp"><div class="t">${esc(b.title)}</div><div class="m">${esc(meta.join(' · '))}</div></span></button>`;
+  const lz = lzFor(b);
+  const badge = lz ? `<span class="lzlink ${b.done?'ok':''}">${b.done?'Test bestanden':'Lernzettel + Test'}</span>` : '';
+  return `<button class="blk ${b.done?'done':''} ${over?'over':''}" style="--c:${C(b.subj)}" onclick="blockTap('${b.id}')" aria-pressed="${b.done}">
+    <span class="chk" onclick="chkTap(event,'${b.id}')" role="checkbox" aria-checked="${b.done}" aria-label="${lz&&!b.done?'Lektionstest starten':'erledigt'}">${b.done?'✓':''}</span><span class="sp"><div class="t">${esc(b.title)}</div><div class="m">${esc(meta.join(' · '))}${badge}</div></span></button>`;
 }
 function lecHTML(l){ return `<div class="lec"><span class="tm">${l.from}–${l.to}</span><span class="dot" style="background:${C(l.subj)}"></span><span>${esc(l.name)}</span></div>`; }
 const hours = n => { const m=n*BLOCK_MIN; const h=Math.floor(m/60), r=m%60; return h? (r? `${h} h ${r} min` : `${h} h`) : `${r} min`; };
@@ -587,6 +734,50 @@ function viewPlan(){
   return chips + top + html;
 }
 
+function viewLernen(){
+  if (LZ_OPEN) return viewLZ();
+  const t = today(), all = blocks();
+  const monday = addDays(t, -((wd(t)+6)%7)), sunday = addDays(monday, 6);
+  const seen = new Map();
+  all.filter(b=>b.date>=monday && b.date<=sunday && ['Lernen','Vertiefen','Üben'].includes(b.kind)).forEach(b => {
+    const k = b.subj+'|'+topicOf(b); if (!seen.has(k)) seen.set(k, {subj:b.subj, topic:topicOf(b), date:b.date, lz: lzFor(b)});
+  });
+  const rows = [...seen.values()].sort((a,b)=>a.date<b.date?-1:1);
+  const have = rows.filter(r=>r.lz).length;
+  const statusOf = id => { const r = quizRec(id); return r && r.passedAt ? `<span class="pill ok">Test ${r.best} %</span>` : r ? `<span class="pill warn">Test ${r.last} %</span>` : '<span class="pill">Test offen</span>'; };
+  const week = `<div class="card"><h2>Diese Woche <span class="cnt">${have} von ${rows.length} Lernzetteln da</span></h2>
+    ${rows.length ? rows.map(r => `<div class="wk"><span class="dot" style="background:${C(r.subj)}"></span><span class="sp">${esc(r.topic)}<div class="tiny">${esc(SUBJECTS[r.subj].short)} · ab ${fmtShort(r.date)}</div></span>
+      ${r.lz ? `<button class="btn sm" onclick="LZ_OPEN={id:'${r.lz.id}'};render();window.scrollTo(0,0)">Öffnen</button>` : '<span class="pill bad">fehlt noch</span>'}</div>`).join('') : '<div class="empty">Diese Woche keine neuen Themen.</div>'}
+    ${rows.length-have ? `<p class="tiny" style="margin:10px 0 0">Fehlende Lernzettel baut Claude aus deinen Unterlagen nach und nach, immer vor dem jeweiligen Lerntag. Neue Folien oder Transkripte einfach an Claude schicken.</p>`:''}</div>`;
+  const bySubj = ['klr','recht','ebwl','eng','mathe'].map(s => {
+    const list = LZ_INDEX.filter(x=>x.subj===s);
+    if (!list.length) return '';
+    return `<div class="card"><h2><span class="row" style="gap:8px"><span class="dot" style="background:${C(s)}"></span>${esc(SUBJECTS[s].short)}</span><span class="cnt">${list.length} von ${TOPICS[s].length} Themen</span></h2>
+      ${list.map(x=>`<div class="wk"><span class="sp">${esc(x.topic)}</span>${statusOf(x.id)}<button class="btn sm" onclick="LZ_OPEN={id:'${x.id}'};render();window.scrollTo(0,0)">Öffnen</button></div>`).join('')}</div>`;
+  }).join('');
+  return `<div class="grid two"><div class="grid">${week}</div><div class="grid">${bySubj}</div></div>`;
+}
+function viewLZ(){
+  const id = LZ_OPEN.id, lz = LZ_CACHE[id];
+  if (!lz) { loadLZ(id).then(()=>{ if (VIEW==='lernen' && LZ_OPEN && LZ_OPEN.id===id) render(); }).catch(e=>{ toast(e.message); LZ_OPEN=null; render(); }); return '<div class="card"><div class="empty">Lernzettel wird geladen …</div></div>'; }
+  const s = SUBJECTS[lz.subj], qr = quizRec(id);
+  const block = LZ_OPEN.blockId ? blocks().find(b=>b.id===LZ_OPEN.blockId) : null;
+  const sec = (h, body, cls='') => `<div class="card ${cls}"><h3>${esc(h)}</h3><div class="body">${body}</div></div>`;
+  return `<div class="lz" style="--c:${s.color}">
+    <div class="lz-head"><button class="btn sm" onclick="LZ_OPEN=null;render()">‹ Zurück</button><span class="sp"></span>${qr?`<span class="pill ${qr.passedAt?'ok':'warn'}">Bester Test: ${qr.best} %</span>`:''}</div>
+    <div class="card" style="border-color:color-mix(in srgb,${s.color} 50%,transparent)"><div class="row" style="gap:8px;margin-bottom:6px"><span class="dot" style="background:${s.color}"></span><span class="small muted">${esc(s.name)}</span></div>
+      <h3 style="font-size:20px;margin:0 0 6px">${esc(lz.title)}</h3><div class="tiny">${esc(lz.quelle)}</div>
+      ${block?`<div class="small" style="margin-top:8px">Für deinen Block am ${fmtShort(block.date)} (${esc(block.kind)}). Erledigt, sobald du den Test mit mindestens ${Math.round(PASS*100)} % bestehst.</div>`:''}
+      <div class="body" style="margin-top:10px">${lz.kurz}</div></div>
+    ${lz.abschnitte.map(a=>sec(a.h, a.html)).join('')}
+    ${lz.beispiele&&lz.beispiele.length?`<div class="card"><h3>Beispiele</h3><div class="body">${lz.beispiele.map(b=>`<p><b>${esc(b.h)}</b><br>${b.html}</p>`).join('')}</div></div>`:''}
+    ${lz.tipps&&lz.tipps.length?`<div class="card tipp"><h3>Klausurtipps</h3><div class="body"><ul>${lz.tipps.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`:''}
+    <div class="card spick"><h3>Spickzettel</h3><ul>${lz.spick.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+    ${lz.vok&&lz.vok.length?`<div class="card"><h3>Fachbegriffe (${lz.vok.length})</h3>${lz.vok.map(v=>`<div class="vok"><b>${esc(v.b)}</b><span>${esc(v.d)}</span></div>`).join('')}</div>`:''}
+    <div class="lzbtn"><button class="btn pri" onclick="startQuiz('${id}', ${LZ_OPEN.blockId?`'${LZ_OPEN.blockId}'`:'null'})">Lektionstest starten · ${Math.min(QUIZ_LEN, lz.quiz.length)} Fragen</button></div>
+  </div>`;
+}
+
 function viewWoche(){
   const t = today();
   const monday = addDays(t, -((wd(t)+6)%7) + 7*WEEK_OFFSET);
@@ -649,7 +840,7 @@ function viewMehr(){
   </div><div class="grid">
    <div class="card"><h2>Sicherung</h2><p class="small muted" style="margin-top:0">Lade deinen kompletten Fortschritt als Datei herunter oder spiel eine Sicherung ein (wird zusammengeführt, nicht überschrieben).</p>
      <div class="btns"><button class="btn" onclick="exportState()">Sicherung herunterladen</button><label class="btn">Sicherung einspielen<input type="file" accept="application/json" class="hide" onchange="importState(this)"></label></div></div>
-   <div class="card"><h2>Über dein Cockpit</h2><div class="small muted">Wintersemester 2026/27 · 1. Semester · 35 ECTS<br>Lernplan: ${BASE.length} Blöcke à ${BLOCK_MIN} min bis zur Hausarbeit-Abgabe am 05.02.<br>Schwer gewichtet: Mathe, Recht · Englisch etwas leichter<br><br>Die Themen in den Lernblöcken sind <b>vorläufig</b>. Sobald du mir Folien oder Transkripte schickst, ersetze ich sie durch deine echten Lernzettel.<br><br>Nicht gespeichert: Name, Matrikelnummer, Passwörter.</div></div>
+   <div class="card"><h2>Über dein Cockpit</h2><div class="small muted">Wintersemester 2026/27 · 1. Semester · 35 ECTS<br>Lernplan: ${BASE.length} Blöcke à ${BLOCK_MIN} min bis zur Hausarbeit-Abgabe am 05.02.<br>Schwer gewichtet: Mathe, Recht · Englisch etwas leichter<br><br>Die Themen stammen aus deinen Skripten (KLR, Recht, Mathe Teil 1+2, ABWL-Folien, Buchführung). Englisch ist noch grob geplant. Blöcke mit Lernzettel gelten erst nach bestandenem Lektionstest (ab 80 %) als erledigt.<br><br>Nicht gespeichert: Name, Matrikelnummer, Passwörter.</div></div>
   </div></div>`;
 }
 function connect(){
@@ -694,7 +885,7 @@ function finishToday(){
   openSheet(`<h3>Für heute fertig</h3><p class="small" style="margin:0">Gut gemacht für heute. Die ${open.length} offenen Blöcke verteile ich so:</p>${movesHTML(PENDING)}
    <div class="btns" style="margin-top:14px"><button class="btn pri" onclick="applyMoves(PENDING)">Ab morgen verteilen</button><button class="btn ghost" onclick="closeSheet()">Doch weiterlernen</button></div>`);
 }
-function openSheet(html){ document.getElementById('sheet').innerHTML = `<div class="sheet-bg" onclick="if(event.target===this)closeSheet()"><div class="sheet" role="dialog">${html}</div></div>`; }
+function openSheet(html, tall){ document.getElementById('sheet').innerHTML = `<div class="sheet-bg" ${tall?'':'onclick="if(event.target===this)closeSheet()"'}><div class="sheet" role="dialog" style="${tall?'max-height:94vh':''}">${html}</div></div>`; }
 function closeSheet(){ document.getElementById('sheet').innerHTML=''; }
 let toastT; function toast(m){ const el=document.getElementById('toast'); el.textContent=m; el.classList.remove('hide'); clearTimeout(toastT); toastT=setTimeout(()=>el.classList.add('hide'), 2600); }
 
@@ -703,7 +894,8 @@ function render(){
   document.getElementById('title').textContent = VIEWS[VIEW].t;
   const p = periodOf(t);
   document.getElementById('subtitle').textContent = fmtLong(t) + (p?' · '+p.label:'');
-  document.getElementById('view').innerHTML = ({heute:viewHeute, plan:viewPlan, woche:viewWoche, pruef:viewPruef, mehr:viewMehr})[VIEW]();
+  document.getElementById('view').innerHTML = ({heute:viewHeute, plan:viewPlan, lernen:viewLernen, woche:viewWoche, pruef:viewPruef, mehr:viewMehr})[VIEW]();
+  if (VIEW==='lernen' && LZ_OPEN) document.getElementById('title').textContent = 'Lernzettel';
   drawNav(); drawSync();
 }
 function delTask(id){ setRec('t:'+id, null); render(); toast('Aufgabe gelöscht'); }

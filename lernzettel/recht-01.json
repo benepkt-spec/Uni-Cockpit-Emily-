@@ -1,0 +1,352 @@
+{
+"id": "recht-01",
+"subj": "recht",
+"topic": "Recht, Rechtsnormen & Rechtsgebiete",
+"title": "Recht, Rechtsnormen & Rechtsgebiete",
+"quelle": "Skript Recht · Teil 1, Abschnitt 1, Kapitel 1 · Skriptseiten 1–6",
+"kurz": "<p>Hier geht es um die Basis: <b>Was ist Recht</b> und worin unterscheidet es sich von Sitte und Moral? <b>Wie entstehen Rechtsnormen</b>, also Gesetze, Verordnungen, Satzungen, EU-Recht, Gewohnheitsrecht und Richterrecht? Und wie grenzt man <b>öffentliches Recht und Privatrecht</b> ab? Diese Abgrenzung entscheidet, welches Gericht zuständig ist.</p>",
+"abschnitte": [
+{
+"h": "1. Wozu gibt es Recht?",
+"html": "<p>Menschen können in einer Gemeinschaft nicht ohne <b>verbindliche Verhaltensregeln</b> (Gebote und Verbote) zusammenleben. Sonst herrschen Faustrecht und Chaos. Wer sich nicht an die Regeln hält, muss mit <b>staatlichem Zwang</b> rechnen.</p><p><b>Gerechtigkeit</b> ist das Ideal, an dem sich jede Rechtsordnung orientieren soll. Daraus folgen z. B. Gleichheit vor dem Gesetz und Menschenwürde.</p><div class='scroll'><table><tr><th>Ausgleichende Gerechtigkeit</th><th>Austeilende Gerechtigkeit</th></tr><tr><td>Die Verhältnisse der Menschen <b>untereinander</b> sind gerecht geregelt.<br>Beispiel: Wer einen Schaden verursacht, gleicht ihn aus.</td><td>Rechte und Pflichten des <b>Einzelnen gegenüber der Gemeinschaft</b>.<br>Beispiel: Steuern, Sozialleistungen.</td></tr></table></div>"
+},
+{
+"h": "2. Recht, Sitte und Moral",
+"html": "<div class='scroll'><table><tr><th></th><th>Recht</th><th>Sitte</th><th>Moral (Sittlichkeit)</th></tr><tr><td><b>Was?</b></td><td>Verbindliche Verhaltensnormen</td><td>Bräuche und Gewohnheiten, gesellschaftliche Wertordnung</td><td>Verpflichtung aus Gewissen, Religion/Weltanschauung, sozialen Normen</td></tr><tr><td><b>Durchsetzung</b></td><td>Staatlicher Zwang und Sanktionen</td><td>Kein staatlicher Zwang, höchstens gesellschaftliche Ächtung</td><td>Kein Zwang, aber „Gewissensbisse“</td></tr><tr><td><b>Bewertet</b></td><td>Grundsätzlich nur die <b>Tat</b></td><td>Äußeres Verhalten</td><td>Schon das <b>Innere</b>, also Gedanken und Motive</td></tr></table></div><p><b>Verflechtungen:</b> Das Recht greift Sitte und Moral auf, z. B. die <b>Verkehrssitte in § 157 BGB</b> (Vertragsauslegung) und die <b>Sittenwidrigkeit in § 138 BGB</b> („Anstandsgefühl aller billig und gerecht Denkenden“).</p><p>Vieles, was rechtlich erlaubt ist, kann moralisch verwerflich sein. Lügen ist z. B. nur unter bestimmten Voraussetzungen strafbar, etwa beim Betrug.</p>"
+},
+{
+"h": "3. Wie entstehen Rechtsnormen?",
+"html": "<p><b>I. Geschriebenes Recht</b></p><ul><li><b>Verfassung und Gesetze</b> (Gesetze im <b>formellen</b> Sinn): vom Parlament im Gesetzgebungsverfahren beschlossen (geregelt im Grundgesetz bzw. in den Landesverfassungen).</li><li><b>Rechtsverordnungen</b> (Gesetze im <b>materiellen</b> Sinn): von Bundesregierung, Bundesministern oder Landesregierung erlassen, <b>ohne Parlament</b>. Voraussetzung ist eine <b>Ermächtigung in einem Parlamentsgesetz (Art. 80 GG)</b>. Beispiel: Das StVG ermächtigt zum Erlass der StVO. <b>Wirkung: genau wie ein Parlamentsgesetz.</b></li><li><b>Autonome Satzungen</b>: Ein Gesetz ermächtigt juristische Personen des öffentlichen Rechts (z. B. Gemeinden, Hochschulen), Normen zu setzen, die für die Betroffenen wie ein Gesetz wirken. <b>Satzungen privater Vereine sind keine Rechtsnormen</b>, denn Privatpersonen dürfen kein Recht setzen.</li><li><b>EU-Recht</b>: primäres Unionsrecht (Verträge EUV, AEUV) und sekundäres Unionsrecht (v. a. Verordnungen, Richtlinien). <b>Vorrang vor nationalem Recht.</b></li></ul><p><b>II. Gewohnheitsrecht</b> ist heute selten und bindet ohne geschriebene Regel. Es braucht <b>drei Voraussetzungen</b>:</p><ul><li>1. eine <b>Übung</b> (bestimmtes Verhalten),</li><li>2. über einen <b>längeren Zeitraum</b>, nicht nur vorübergehend,</li><li>3. die <b>Überzeugung</b>, dass es sich um eine <b>rechtliche Pflicht</b> handelt.</li></ul><p>Beispiel: Anwälte erscheinen vor Gericht in Robe, wo das nicht gesetzlich geregelt ist.</p><p><b>III. Richterliche Rechtsfortbildung</b></p><ul><li>Gerichte <b>setzen kein Recht</b>.</li><li>Sind Gesetze lückenhaft, können Gerichte die <b>Lücke im Urteil füllen</b>. Das gilt vor allem für die Bundesgerichte.</li><li>Untere Gerichte folgen dem oft, <b>müssen aber nicht</b>. Weichen sie ab, riskieren sie die Aufhebung durch das obere Gericht.</li><li>Langjährig gleiche Rechtsprechung (<b>ständige Rechtsprechung</b>) kann zu Gewohnheitsrecht werden.</li><li>Besonders wichtig ist die Rechtsfortbildung im <b>Arbeitsrecht</b>.</li></ul>"
+},
+{
+"h": "4. Öffentliches Recht vs. Privatrecht",
+"html": "<div class='scroll'><table><tr><th>Privatrecht (Zivilrecht)</th><th>Öffentliches Recht</th></tr><tr><td>Beziehungen der <b>Bürger untereinander</b></td><td>Beziehung <b>Staat – Bürger</b></td></tr><tr><td><b>Gleichordnung</b>: Die Beteiligten stehen sich gleichberechtigt gegenüber.</td><td><b>Über- und Unterordnung</b>: Der Staat handelt hoheitlich.</td></tr><tr><td>Bürgerliches Recht (BGB), Handels-, Wirtschafts-, Arbeitsrecht</td><td>Verfassungs-, Verwaltungs-, Steuer- und Abgabenrecht, <b>Strafrecht</b></td></tr><tr><td>Rechtsweg: <b>ordentliche Gerichte</b> (Amtsgericht, Landgericht)</td><td>Rechtsweg: <b>Verwaltungs- und Verfassungsgerichte</b></td></tr></table></div><p><b>Achtung, Klausurklassiker:</b> Nicht jedes Handeln des Staates ist öffentliches Recht. Entscheidend ist, ob er gerade <b>als Hoheitsträger</b> auftritt.</p><ul><li>Die Stadt <b>kauft ein Grundstück</b> von einem Bürger: Sie handelt wie eine Privatperson, also <b>Privatrecht</b> (Kaufvertrag).</li><li>Die Stadt <b>erteilt eine Baugenehmigung</b>: hoheitliches Handeln, also <b>öffentliches Recht</b>.</li></ul><p><b>Beides gleichzeitig:</b> Bei Fahrerflucht nach einem Unfall gibt es ein Strafverfahren (öffentliches Recht) und eine Schadensersatzklage (Privatrecht).</p><p><b>Sonderfall:</b> Für bestimmte öffentlich-rechtliche Sachverhalte ist trotzdem der ordentliche Rechtsweg vorgesehen, z. B. Schadensersatz wegen <b>Amtspflichtverletzung</b> eines Beamten.</p>"
+},
+{
+"h": "5. Bürgerliches Recht und Sonderprivatrecht",
+"html": "<ul><li><b>Bürgerliches Recht</b> = allgemeines Privatrecht, gilt <b>für jedermann</b>. Wichtigstes Gesetz: das <b>BGB</b>.</li><li><b>Sonderprivatrecht</b> gilt nur für einen <b>bestimmten Personenkreis</b>:<ul><li><b>Handelsrecht</b>: für Kaufleute (HGB)</li><li><b>Wirtschaftsrecht</b>: für die gewerbliche Wirtschaft</li><li><b>Arbeitsrecht</b>: für abhängig beschäftigte Arbeitnehmer</li></ul></li></ul>"
+}
+],
+"beispiele": [
+{
+"h": "Ist das eine Rechtsnorm?",
+"html": "Die Satzung des Tennisvereins „TC Grün-Weiß e. V.“ verbietet Straßenschuhe auf dem Platz. Das ist <b>keine Rechtsnorm</b>, weil ein privater Verein kein Recht setzen kann. Die Satzung bindet die Mitglieder nur vertraglich. Ganz anders die <b>Hundesteuersatzung der Stadt</b>: Sie ist eine autonome Satzung einer Gemeinde und wirkt wie ein Gesetz."
+},
+{
+"h": "Öffentlich oder privat?",
+"html": "Die Hochschule bestellt 200 Laptops bei einem Händler: <b>Privatrecht</b> (Kaufvertrag, Gleichordnung). Die Hochschule exmatrikuliert eine Studentin: <b>öffentliches Recht</b> (hoheitliche Maßnahme, Verwaltungsakt). Ein Streit darüber gehört vors <b>Verwaltungsgericht</b>."
+},
+{
+"h": "Gewohnheitsrecht prüfen",
+"html": "In einer WG wird seit Jahren sonntags gemeinsam gekocht. Das ist zwar eine lange Übung, aber niemand hält es für eine <b>rechtliche Pflicht</b>. Damit fehlt Voraussetzung 3, es ist <b>kein Gewohnheitsrecht</b>, sondern höchstens Sitte."
+}
+],
+"tipps": [
+"Abgrenzung öffentliches Recht/Privatrecht immer über die Frage: <b>Handelt der Staat hoheitlich (Über-/Unterordnung)?</b> Dass eine Behörde beteiligt ist, reicht nicht.",
+"Gewohnheitsrecht: Die <b>drei Voraussetzungen</b> (Übung, Dauer, Rechtsüberzeugung) auswendig können und im Fall einzeln prüfen.",
+"Rechtsverordnung: Immer die <b>Ermächtigungsgrundlage (Art. 80 GG)</b> nennen. Sie wirkt wie ein Gesetz.",
+"Beliebte Falle: <b>Vereinssatzung ≠ Rechtsnorm</b>, Gemeindesatzung = Rechtsnorm.",
+"Strafrecht gehört zum <b>öffentlichen Recht</b>, auch wenn es um „Bürger gegen Bürger“ zu gehen scheint."
+],
+"spick": [
+"Recht = verbindlich + staatlich durchsetzbar; Sitte = Brauch ohne Zwang; Moral = Gewissen, bewertet auch Gedanken",
+"Ausgleichende Gerechtigkeit: untereinander · austeilende: Einzelner ↔ Gemeinschaft",
+"§ 157 BGB Verkehrssitte · § 138 BGB Sittenwidrigkeit",
+"Gesetz formell = Parlament · RVO = materielles Gesetz, braucht Ermächtigung (Art. 80 GG)",
+"Satzung: Gemeinde/Hochschule ja, privater Verein nein",
+"EU-Recht: primär (EUV, AEUV), sekundär (VO, RL), Vorrang",
+"Gewohnheitsrecht: Übung + Dauer + Rechtsüberzeugung",
+"Gerichte setzen kein Recht, füllen aber Lücken (v. a. Arbeitsrecht)",
+"Öffentliches Recht: Über-/Unterordnung, Verwaltungsgericht · Privatrecht: Gleichordnung, AG/LG",
+"Stadt kauft Grundstück = privat · Baugenehmigung = öffentlich",
+"Sonderprivatrecht: Handels-, Wirtschafts-, Arbeitsrecht"
+],
+"vok": [
+{
+"b": "Rechtsnorm",
+"d": "Verbindliche, abstrakt-generelle Regel, die staatlich durchgesetzt werden kann"
+},
+{
+"b": "Formelles Gesetz",
+"d": "Vom Parlament im Gesetzgebungsverfahren beschlossenes Gesetz"
+},
+{
+"b": "Rechtsverordnung (RVO)",
+"d": "Von der Exekutive aufgrund gesetzlicher Ermächtigung erlassene Norm (Gesetz im materiellen Sinn)"
+},
+{
+"b": "Autonome Satzung",
+"d": "Norm einer juristischen Person des öffentlichen Rechts (z. B. Gemeinde) aufgrund gesetzlicher Ermächtigung"
+},
+{
+"b": "Gewohnheitsrecht",
+"d": "Ungeschriebenes Recht aus lang andauernder Übung + Rechtsüberzeugung"
+},
+{
+"b": "Ständige Rechtsprechung",
+"d": "Über lange Zeit gleich entschiedene Rechtsfrage durch die Gerichte"
+},
+{
+"b": "Öffentliches Recht",
+"d": "Rechtsbeziehungen mit Über-/Unterordnung zwischen Staat und Bürger"
+},
+{
+"b": "Privatrecht (Zivilrecht)",
+"d": "Rechtsbeziehungen gleichgeordneter Bürger untereinander"
+},
+{
+"b": "Hoheitliches Handeln",
+"d": "Der Staat handelt kraft öffentlicher Gewalt (z. B. Genehmigung, Bescheid)"
+},
+{
+"b": "Sonderprivatrecht",
+"d": "Privatrecht nur für bestimmte Gruppen: Handels-, Wirtschafts-, Arbeitsrecht"
+},
+{
+"b": "Rechtsweg",
+"d": "Welche Gerichtsbarkeit zuständig ist (ordentliche Gerichte vs. Verwaltungs-/Verfassungsgerichte)"
+}
+],
+"quiz": [
+{
+"id": "q1",
+"q": "Was unterscheidet Recht grundlegend von Sitte und Moral?",
+"o": [
+"Recht kann mit staatlichem Zwang durchgesetzt werden",
+"Recht bewertet auch Gedanken und Motive",
+"Recht beruht auf gesellschaftlichen Bräuchen",
+"Recht gilt nur für Kaufleute"
+],
+"a": 0,
+"why": "Nur Rechtsnormen sind verbindlich und können mit staatlichem Zwang (Sanktionen, Vollstreckung) durchgesetzt werden. Sitte und Moral haben keinen staatlichen Zwang.",
+"no": [
+"",
+"Das ist gerade das Kennzeichen der Moral. Das Recht bestraft grundsätzlich nur die Tat.",
+"Das beschreibt die Sitte (gesellschaftliche Wertordnung).",
+"Das wäre Handelsrecht als Sonderprivatrecht. Recht allgemein gilt für alle."
+],
+"ex": "Wer einen Kaufpreis nicht zahlt, kann verklagt und vollstreckt werden (Recht). Wer nicht grüßt, wird höchstens schief angeschaut (Sitte).",
+"merk": "Recht = Regel + Staat dahinter."
+},
+{
+"id": "q2",
+"q": "Welche Voraussetzungen braucht Gewohnheitsrecht?",
+"o": [
+"Übung, Dauer und Rechtsüberzeugung",
+"Übung und ein BGH-Urteil",
+"Ermächtigung nach Art. 80 GG",
+"Zustimmung von Bundestag und Bundesrat"
+],
+"a": 0,
+"why": "Gewohnheitsrecht entsteht ohne geschriebene Regel. Nötig sind eine Übung, die über einen längeren Zeitraum besteht, und die Überzeugung der Beteiligten, dass sie rechtlich verpflichtet sind.",
+"no": [
+"",
+"Ein Urteil ist nicht nötig. Gerichte setzen kein Recht, ständige Rechtsprechung kann aber zu Gewohnheitsrecht führen.",
+"Art. 80 GG betrifft Rechtsverordnungen, nicht Gewohnheitsrecht.",
+"Mit Parlamentszustimmung wäre es geschriebenes Recht (Gesetz)."
+],
+"ex": "Die Robenpflicht von Anwälten vor Gericht (wo nicht gesetzlich geregelt): seit langem geübt und als Pflicht empfunden.",
+"merk": "Gewohnheitsrecht = Übung + Dauer + „Das muss so sein“ (Rechtsüberzeugung)."
+},
+{
+"id": "q3",
+"q": "Eine Stadt kauft von einem Bürger ein Grundstück, um dort eine Kita zu bauen. Welches Recht ist anwendbar?",
+"o": [
+"Privatrecht – die Stadt handelt wie eine Privatperson",
+"Öffentliches Recht – eine Behörde ist beteiligt",
+"Strafrecht – es geht um Eigentum an Grundstücken",
+"Gewohnheitsrecht – Städte kaufen schon immer Land"
+],
+"a": 0,
+"why": "Entscheidend ist nicht, wer handelt, sondern wie: Beim Kauf steht die Stadt dem Bürger gleichgeordnet gegenüber, wie eine Privatperson. Es gilt also Privatrecht (BGB-Kaufvertrag).",
+"no": [
+"",
+"Die Beteiligung des Staates allein reicht nicht. Öffentliches Recht setzt hoheitliches Handeln (Über-/Unterordnung) voraus.",
+"Strafrecht betrifft Straftaten. Hier geht es um einen Vertrag.",
+"Für den Kaufvertrag gibt es geschriebene Regeln im BGB."
+],
+"ex": "Erteilt dieselbe Stadt später die Baugenehmigung für die Kita, handelt sie hoheitlich. Das ist öffentliches Recht.",
+"merk": "Nicht WER handelt zählt, sondern WIE: hoheitlich = öffentlich, gleichgeordnet = privat."
+},
+{
+"id": "q4",
+"q": "Welche Aussage zu Rechtsverordnungen ist richtig?",
+"o": [
+"Die Exekutive erlässt sie aufgrund gesetzlicher Ermächtigung",
+"Sie wirken schwächer als ein Parlamentsgesetz",
+"Der Bundestag beschließt sie im Gesetzgebungsverfahren",
+"Sie gelten nur für die Mitglieder eines Vereins"
+],
+"a": 0,
+"why": "Rechtsverordnungen (Gesetze im materiellen Sinn) erlassen Regierung oder Ministerien ohne Parlament. Dafür muss ein Parlamentsgesetz sie dazu ermächtigen (Art. 80 GG). Sie wirken dann wie ein Gesetz.",
+"no": [
+"",
+"Falsch: Die RVO hat die gleiche Wirkung wie ein Parlamentsgesetz.",
+"Das wäre ein formelles Gesetz.",
+"Das beschreibt eher eine Vereinssatzung, und die ist gar keine Rechtsnorm."
+],
+"ex": "Das Straßenverkehrsgesetz (StVG) ermächtigt das Ministerium, die Straßenverkehrs-Ordnung (StVO) zu erlassen.",
+"merk": "RVO: Regierung macht's, Parlament erlaubt's (Art. 80 GG), wirkt wie Gesetz."
+},
+{
+"id": "q5",
+"q": "Ist die Satzung eines privaten Sportvereins eine Rechtsnorm?",
+"o": [
+"Nein, Privatpersonen dürfen kein Recht setzen",
+"Ja, jede Satzung ist eine autonome Satzung",
+"Ja, wenn der Verein eingetragen ist",
+"Nur wenn sie älter als 10 Jahre ist (Gewohnheitsrecht)"
+],
+"a": 0,
+"why": "Autonome Satzungen mit Gesetzeswirkung können nur juristische Personen des öffentlichen Rechts aufgrund gesetzlicher Ermächtigung erlassen, z. B. Gemeinden oder Hochschulen. Private Vereinssatzungen haben keine Rechtsnormqualität.",
+"no": [
+"",
+"Nur Satzungen öffentlich-rechtlicher Körperschaften sind autonome Satzungen im Sinne von Rechtsnormen.",
+"Auch ein eingetragener Verein (e. V.) bleibt privat und kann kein Recht setzen.",
+"Alter allein macht nichts zu Gewohnheitsrecht. Es fehlt die Rechtsüberzeugung der Allgemeinheit."
+],
+"ex": "Gebührensatzung der Hochschule: Rechtsnorm. Satzung des Schachclubs: keine Rechtsnorm.",
+"merk": "Satzung nur mit Hoheit: Gemeinde ja, Verein nein."
+},
+{
+"id": "q6",
+"q": "Wozu gehört das Strafrecht?",
+"o": [
+"Zum öffentlichen Recht",
+"Zum Privatrecht",
+"Zum Sonderprivatrecht",
+"Zum Handelsrecht"
+],
+"a": 0,
+"why": "Im Strafrecht tritt der Staat dem Bürger hoheitlich gegenüber (er verfolgt und bestraft). Es gehört deshalb zum öffentlichen Recht, neben Verfassungs-, Verwaltungs- sowie Steuer- und Abgabenrecht.",
+"no": [
+"",
+"Privatrecht regelt Beziehungen gleichgeordneter Bürger. Strafe verhängt aber nur der Staat.",
+"Sonderprivatrecht ist Privatrecht für bestimmte Gruppen (z. B. Kaufleute, Arbeitnehmer).",
+"Handelsrecht ist Sonderprivatrecht für Kaufleute."
+],
+"ex": "Fahrerflucht: Die Bestrafung ist öffentliches Recht (Strafrecht), der Schadensersatz für das Opfer ist Privatrecht.",
+"merk": "Strafe kommt vom Staat, also öffentliches Recht."
+},
+{
+"id": "q7",
+"q": "Welche Gerichte sind für bürgerlich-rechtliche (privatrechtliche) Streitigkeiten zuständig?",
+"o": [
+"Die ordentlichen Gerichte (Amts-, Landgericht)",
+"Die Verwaltungsgerichte (VG, OVG, BVerwG)",
+"Das Bundesverfassungsgericht in Karlsruhe",
+"Keines – Privatleute müssen sich selbst einigen"
+],
+"a": 0,
+"why": "Alle bürgerlichen Rechtsstreitigkeiten gehören vor die ordentlichen Gerichte (Amtsgericht, Landgericht usw.). Deshalb ist die Abgrenzung öffentliches/privates Recht so wichtig: Sie bestimmt den Rechtsweg.",
+"no": [
+"",
+"Verwaltungsgerichte sind für öffentlich-rechtliche Streitigkeiten zuständig.",
+"Das Verfassungsgericht entscheidet Verfassungsfragen.",
+"Privatrechtliche Ansprüche kann man selbstverständlich einklagen."
+],
+"ex": "Streit um die Mietkaution: Amtsgericht. Streit um eine Baugenehmigung: Verwaltungsgericht.",
+"merk": "Bürger gegen Bürger: AG/LG. Bürger gegen hoheitlichen Staat: Verwaltungsgericht."
+},
+{
+"id": "q8",
+"q": "Was gilt für die richterliche Rechtsfortbildung?",
+"o": [
+"Sie füllen Gesetzeslücken, setzen aber kein Recht",
+"Untere Gerichte sind an höhere Urteile immer gebunden",
+"Gerichte dürfen eigene neue Gesetze erlassen",
+"Im Arbeitsrecht spielt sie keine Rolle"
+],
+"a": 0,
+"why": "Gerichte sind keine Gesetzgeber. Wenn ein Gesetz einen Fall aber nicht löst (Lücke), füllen sie die Lücke im Urteil, vor allem die obersten Bundesgerichte.",
+"no": [
+"",
+"Untere Gerichte folgen oft, müssen aber nicht. Sie riskieren dann allerdings, dass ihr Urteil aufgehoben wird.",
+"Gesetze erlässt das Parlament, nicht das Gericht.",
+"Im Gegenteil: Im Arbeitsrecht ist Rechtsfortbildung besonders wichtig."
+],
+"ex": "Viele Regeln zum Arbeitskampf (Streik) stammen aus der Rechtsprechung des Bundesarbeitsgerichts, nicht aus einem Gesetz.",
+"merk": "Richter füllen Lücken, sie schreiben keine Gesetze."
+},
+{
+"id": "q9",
+"q": "Was ist Sonderprivatrecht?",
+"o": [
+"Privatrecht nur für bestimmte Gruppen, z. B. Kaufleute",
+"Das BGB, weil es für jedermann gilt",
+"Öffentliches Recht für besondere Ausnahmefälle",
+"Das Recht der Europäischen Union (EUV, AEUV)"
+],
+"a": 0,
+"why": "Das bürgerliche Recht (BGB) gilt für alle. Sonderprivatrecht gilt nur für bestimmte Adressaten: Handelsrecht (Kaufleute), Wirtschaftsrecht (gewerbliche Wirtschaft), Arbeitsrecht (abhängig Beschäftigte).",
+"no": [
+"",
+"Das BGB ist gerade das allgemeine Privatrecht für jedermann.",
+"Sonderprivatrecht ist Privatrecht, kein öffentliches Recht.",
+"EU-Recht ist eine Rechtsquelle, keine Kategorie des Privatrechts."
+],
+"ex": "Ein Privatmann verkauft sein Fahrrad: BGB. Ein Großhändler verkauft Ware an einen Händler: zusätzlich HGB (Handelskauf).",
+"merk": "BGB für alle, Sonderprivatrecht für bestimmte Gruppen."
+},
+{
+"id": "q10",
+"q": "Welche Art von Gerechtigkeit ist betroffen, wenn es um die Rechte und Pflichten des Einzelnen gegenüber der Gemeinschaft geht?",
+"o": [
+"Austeilende Gerechtigkeit",
+"Ausgleichende Gerechtigkeit",
+"Vertragsgerechtigkeit",
+"Verkehrssitte"
+],
+"a": 0,
+"why": "Austeilende Gerechtigkeit betrifft das Verhältnis Einzelner zu Gemeinschaft, z. B. gerechte Verteilung von Lasten und Leistungen.",
+"no": [
+"",
+"Ausgleichende Gerechtigkeit betrifft die Verhältnisse der Menschen untereinander.",
+"Ist kein Begriff aus diesem Kapitel.",
+"Die Verkehrssitte (§ 157 BGB) ist ein Auslegungsmaßstab, keine Gerechtigkeitsform."
+],
+"ex": "Einkommensabhängige Steuern: austeilend. Schadensersatz nach einem Unfall: ausgleichend.",
+"merk": "Austeilen: die Gemeinschaft verteilt. Ausgleichen: zwischen zwei Menschen."
+},
+{
+"id": "q11",
+"q": "Welche Norm verweist im BGB auf die Moralvorstellungen der Gesellschaft („Anstandsgefühl aller billig und gerecht Denkenden“)?",
+"o": [
+"§ 138 BGB (Sittenwidrigkeit)",
+"§ 433 BGB (Kaufvertrag)",
+"Art. 80 GG",
+"§ 2 BGB (Volljährigkeit)"
+],
+"a": 0,
+"why": "§ 138 BGB erklärt sittenwidrige Rechtsgeschäfte für nichtig. Was sittenwidrig ist, bestimmt sich nach dem Anstandsgefühl aller billig und gerecht Denkenden. Das ist das Bindeglied zwischen Recht und Moral.",
+"no": [
+"",
+"§ 433 regelt die Pflichten aus dem Kaufvertrag.",
+"Art. 80 GG regelt die Ermächtigung für Rechtsverordnungen.",
+"§ 2 regelt die Volljährigkeit mit 18 und ist strenges Recht ohne Wertung."
+],
+"ex": "Ein Kredit mit 80 % Zinsen an eine Person in Notlage kann nach § 138 BGB sittenwidrig und damit nichtig sein.",
+"merk": "§ 138 = Moral im BGB, § 157 = Sitte im BGB."
+},
+{
+"id": "q12",
+"q": "Wie verhält sich EU-Recht zum deutschen Recht?",
+"o": [
+"EU-Recht hat Vorrang vor dem nationalen Recht",
+"Deutsches Recht hat immer Vorrang",
+"EU-Recht gilt nur, wenn der Bundestag jede Regel einzeln bestätigt",
+"EU-Recht ist Gewohnheitsrecht"
+],
+"a": 0,
+"why": "Das Unionsrecht genießt Vorrang gegenüber dem nationalen Recht. Es besteht aus primärem (EUV, AEUV) und sekundärem Unionsrecht (v. a. Verordnungen und Richtlinien), und sein Einfluss ist beachtlich.",
+"no": [
+"",
+"Falsch: Bei Widerspruch geht EU-Recht vor.",
+"EU-Verordnungen gelten unmittelbar, Richtlinien werden umgesetzt. Eine Einzelbestätigung jeder Regel gibt es nicht.",
+"EU-Recht ist geschriebenes Recht."
+],
+"ex": "Die Datenschutz-Grundverordnung (DSGVO) gilt als EU-Verordnung direkt in Deutschland.",
+"merk": "EU vor Bund: Primärrecht = Verträge, Sekundärrecht = Verordnungen und Richtlinien."
+}
+]
+}

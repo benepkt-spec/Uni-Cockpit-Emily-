@@ -1,0 +1,366 @@
+{
+"id": "ebwl-abwl-01",
+"subj": "ebwl",
+"topic": "ABWL 1: BWL als Wissenschaft",
+"title": "ABWL 1: BWL als Wissenschaft",
+"quelle": "ABWL-Folien Kapitel 1 (1.1 System der Wissenschaften, 1.2 Grundbegriffe, 1.3 Ziele und Zielkonflikte)",
+"kurz": "<p>Das Fundament für ABWL: <b>Wo steht die BWL</b> unter den Wissenschaften, und wie gliedert man sie? Dazu die <b>Grundbegriffe</b> Wirtschaften, ökonomisches Prinzip, Homo oeconomicus, Stakeholder, Wirtschaftseinheiten, Güter und Wirtschaftskreislauf. Außerdem <b>Unternehmensziele</b> mit Zielbeziehungen und Zielkonflikten. Klausurrelevant für Multiple Choice und Lückentexte (Wissen) sowie für kleine Rechnungen und offene Fragen (Anwenden).</p>",
+"abschnitte": [
+{
+"h": "1.1 BWL im System der Wissenschaften",
+"html": "<ul><li><b>Metawissenschaften</b>: z. B. Philosophie, Theologie</li><li><b>Nichtmetaphysische Wissenschaften</b>:<ul><li><b>Idealwissenschaften</b>: Mathematik, Logik</li><li><b>Realwissenschaften</b>: <b>Naturwissenschaften</b> (Physik, Chemie) und <b>Geistes-/Kulturwissenschaften</b>. Zu Letzteren gehören die <b>Wirtschaftswissenschaften</b> sowie Rechts-, Sprach- und Sozialwissenschaften.</li></ul></li></ul><p>Die Wirtschaftswissenschaften bestehen aus <b>VWL und BWL</b>:</p><div class='scroll'><table><tr><th>Volkswirtschaftslehre</th><th>Betriebswirtschaftslehre</th></tr><tr><td><b>„Vogelperspektive“</b></td><td><b>„Froschperspektive“</b></td></tr><tr><td>Gesamtwirtschaftliche Zusammenhänge: Konjunktur, Wachstum, Beschäftigung, Geldpolitik</td><td>Einzelwirtschaftliche Strukturen und Prozesse von Wirtschaftseinheiten: Betriebe, Betriebsstätten, Haushalte</td></tr></table></div><p><b>Gliederung der BWL</b> (nach Wöhe):</p><div class='scroll'><table><tr><th>Institutionell</th><th>Funktionell</th><th>Genetisch</th></tr><tr><td>Allgemeine BWL<br>Spezielle BWL (Branchen, z. B. Industrie, Handel, Banken)</td><td>Führung & Organisation · Materialwirtschaft · Produktion · Absatz & Marketing · Informationswirtschaft · Personal · Finanzen (Rechnungswesen/Controlling)</td><td>Gründungsphase → Umsatzphase (Betriebsphase) → Liquidationsphase</td></tr></table></div>"
+},
+{
+"h": "1.2 Wirtschaften & ökonomisches Prinzip",
+"html": "<p><b>Wirtschaften</b> (Gustav Cassel, 1923): <b>knappe Güter geplant so einsetzen, dass die Bedürfnisbefriedigung in möglichst vorteilhafter Weise erfolgt.</b></p><div class='scroll'><table><tr><th>Maximumprinzip</th><th>Minimumprinzip</th><th>Optimumprinzip</th></tr><tr><td><b>Input gegeben</b> → maximaler Output</td><td><b>Output gegeben</b> → minimaler Input</td><td><b>Nichts gegeben</b> → optimales Verhältnis Input/Output</td></tr><tr><td>Mit 500 € Monatsbudget ein möglichst schönes Studentenleben</td><td>WG-Zimmer, Essen, Ausgehen und Hobbys mit möglichst wenig Geld</td><td>Mit überschaubarem Geld auf nichts verzichten müssen</td></tr></table></div><p><b>Homo oeconomicus</b>: eine <b>Kunstfigur</b> (Modell) als Anbieter und Nachfrager. Er handelt <b>rational</b>, ist <b>Nutzenmaximierer</b> und <b>kennt alle Handlungsmöglichkeiten und deren Konsequenzen</b>.</p><p><b>Kritik</b> (Hausaufgabe 2): Echte Menschen haben <b>unvollständige Informationen</b>, nur <b>begrenzte Rationalität</b> (Zeit, Rechenkapazität), handeln <b>emotional</b> und nach Gewohnheit, achten auf <b>Fairness</b> und andere Menschen. Außerdem blendet das Modell Nachhaltigkeit und Gemeinwohl aus.</p>"
+},
+{
+"h": "Stakeholder, Wirtschaftseinheiten, Güter",
+"html": "<p><b>Vom Shareholder zum Stakeholder:</b> Ein Unternehmen ist nicht nur seinen Eigentümern (Shareholdern) verpflichtet, sondern allen <b>Anspruchsgruppen</b>: Eigentümer, Management, Mitarbeitende, Kapitalgeber, Kunden, Zulieferer, Wettbewerber, Staat. Dazu kommen die Märkte (Personal-, Geld- und Kapital-, Beschaffungs-, Absatzmarkt) und die Umweltsphären (<b>ökologisch, politisch, technologisch, ökonomisch, sozial</b>).</p><p><b>Wirtschaftseinheiten</b> (nach Art der Bedarfsdeckung):</p><div class='scroll'><table><tr><th>Träger</th><th>Eigenbedarfsdeckung (Konsumtionswirtschaften)</th><th>Fremdbedarfsdeckung (Produktionswirtschaften)</th></tr><tr><td>Öffentliche Hand</td><td>Öffentliche Haushalte (Bund, Länder, Kommunen)</td><td>Öffentliche Unternehmen und Verwaltungen; gemischtwirtschaftliche Unternehmen</td></tr><tr><td>Private Hand</td><td>Private Haushalte (Familie, Single, WG)</td><td>Private Unternehmen</td></tr></table></div><p><b>Wirtschaftsgüter = knappe Güter</b> (sie haben einen Preis). Gegenteil: <b>freie Güter</b>, die nicht knapp sind und keinen Preis haben (z. B. Luft, Sonnenlicht, Meerwasser).</p><ul><li><b>Materielle Güter (Sachgüter)</b><ul><li><b>Produktionsgüter</b>: <b>Potenzialfaktoren</b> (Investitionsgüter, z. B. Maschinen, die mehrfach genutzt werden) und <b>Repetierfaktoren</b> (Werkstoffe, z. B. Rohstoffe, die verbraucht werden)</li><li><b>Konsumgüter</b>: <b>Gebrauchsgüter</b> (z. B. Laptop, mehrfach nutzbar) und <b>Verbrauchsgüter</b> (z. B. Lebensmittel, einmalig)</li></ul></li><li><b>Immaterielle Güter</b>: <b>Dienstleistungen</b> (z. B. Haarschnitt) und <b>Rechte</b> (z. B. Patente)</li></ul><p><b>Wirtschaftskreislauf:</b> <b>Haushalte</b> stellen <b>Arbeit, Boden, Kapital</b> bereit und erhalten <b>Einkommen</b>. <b>Unternehmen</b> liefern <b>Konsumgüter und Dienstleistungen</b> gegen <b>Verkaufserlöse</b>. Der <b>Staat</b> nimmt Steuern ein und zahlt Transfers. Über den <b>Kapitalmarkt (Banken)</b> wird <b>Sparen</b> zu <b>Investieren</b>. Mit dem <b>Ausland</b> gibt es Export und Import.</p>"
+},
+{
+"h": "1.3 Ziele und Zielkonflikte",
+"html": "<p><b>Eigennutz vs. Gemeinnutz:</b> Shareholder-Ansatz und Homo oeconomicus stehen gegen Stakeholder-Ansatz und <b>Nachhaltigkeit</b>.</p><p><b>Zieldimensionen</b> (nach Wöhe):</p><div class='scroll'><table><tr><th>Zielmerkmal</th><th>Ausprägungen</th></tr><tr><td>Zielarten</td><td>monetär vs. nicht-monetär</td></tr><tr><td>Zielhierarchie</td><td>Haupt-/Nebenziele; Mittel-Zweck-Beziehung</td></tr><tr><td>Zeitlicher Bezug</td><td>lang-, mittel-, kurzfristig</td></tr><tr><td>Organisatorischer Bezug</td><td>Unternehmen, Bereich, Abteilung</td></tr><tr><td>Zielinhalte</td><td><b>Sachziele vs. Formalziele</b></td></tr><tr><td>Zielbeziehungen</td><td><b>komplementär, konkurrierend, indifferent</b></td></tr></table></div><p><b>Ziele von Unternehmen</b> (nach Thommen):</p><ul><li><b>Formalziele (Erfolgsziele)</b>: <b>Produktivität, Wirtschaftlichkeit, Rentabilität und Gewinn</b></li><li><b>Sachziele</b>: Leistungsziele (Markt-, Produktziele), Finanzziele (Liquidität, Kapitalbeschaffung, Kapital- und Vermögensstruktur), Führungs- und Organisationsziele, soziale und ökologische Ziele</li></ul><p><b>Kennzahlen der Formalziele</b> (Standarddefinitionen für Rechenaufgaben):</p><div class='scroll'><table><tr><th>Kennzahl</th><th>Formel</th><th>Misst</th></tr><tr><td>Produktivität</td><td>Outputmenge ÷ Inputmenge</td><td>Mengenmäßige Ergiebigkeit</td></tr><tr><td>Wirtschaftlichkeit</td><td>Ertrag ÷ Aufwand (oder Leistung ÷ Kosten)</td><td>Wertmäßige Ergiebigkeit, &gt; 1 heißt wirtschaftlich</td></tr><tr><td>Rentabilität</td><td>Gewinn ÷ eingesetztes Kapital × 100 %</td><td>Verzinsung des Kapitals</td></tr></table></div><p><b>Zielbeziehungen</b> (Wöhe, Abb. 28):</p><ul><li><b>Komplementär</b>: Ziel 1 fördert Ziel 2 (Kurve steigt). Beispiel: Kundenzufriedenheit ↑ → Umsatz ↑</li><li><b>Konkurrierend</b>: Ziel 1 geht auf Kosten von Ziel 2 (Kurve fällt). Beispiel: Kosten senken ↔ Qualität erhöhen</li><li><b>Indifferent</b>: kein Einfluss aufeinander. Beispiel: Logo neu gestalten ↔ Lagerkosten</li></ul><p><b>Zielkonflikt Ökonomie vs. Ökologie</b>: Auf der Folie steht jeweils ein Vorurteil (These) gegen eine Antithese, z. B.:</p><ul><li><b>Rohstoffe sparen</b>: „Wenig Input = wenig Umsatz“ ↔ „Weniger Verschwendung = geringere Kosten = höherer Gewinn“</li><li><b>Recycling</b>: „umständlich und teuer“ ↔ „steigert Akzeptanz und Zahlungsbereitschaft, senkt Beschaffungskosten“</li><li><b>Emissionen begrenzen</b>: „emissionsarme Maschinen zu teuer“ ↔ „oft energieeffizient, Mehrkosten amortisieren sich schnell“</li></ul><p>Fazit: Viele scheinbare Zielkonflikte sind bei genauem Hinsehen <b>komplementär</b>.</p>"
+}
+],
+"beispiele": [
+{
+"h": "Rechenbeispiel Formalziele",
+"html": "Ein Fahrradladen repariert im Monat <b>400 Räder</b> mit <b>800 Arbeitsstunden</b>. Ertrag 60.000 €, Aufwand 48.000 €, also Gewinn 12.000 €. Eingesetztes Kapital: 100.000 €.<br>Produktivität = 400 ÷ 800 = <b>0,5 Räder pro Stunde</b><br>Wirtschaftlichkeit = 60.000 ÷ 48.000 = <b>1,25</b> (wirtschaftlich, da &gt; 1)<br>Rentabilität = 12.000 ÷ 100.000 × 100 = <b>12 %</b>"
+},
+{
+"h": "Güterarten zuordnen (Hausaufgabe 3)",
+"html": "Backofen einer Bäckerei: <b>Potenzialfaktor</b>. Mehl: <b>Repetierfaktor</b>. Fahrrad für dich privat: <b>Gebrauchsgut</b>. Brötchen: <b>Verbrauchsgut</b>. Steuerberatung: <b>Dienstleistung</b>. Markenrecht an „Haribo“: <b>Recht</b>. Luft zum Atmen: <b>freies Gut</b>."
+},
+{
+"h": "Ökonomisches Prinzip erkennen",
+"html": "„Wir wollen 10.000 Flyer möglichst günstig drucken“: <b>Minimumprinzip</b> (Output fest). „Mit 2.000 € Werbebudget möglichst viele Leute erreichen“: <b>Maximumprinzip</b> (Input fest). „Wie viel Budget für wie viel Reichweite lohnt sich am meisten?“: <b>Optimumprinzip</b>."
+}
+],
+"tipps": [
+"Typische MC-Frage: <b>Maximum vs. Minimum</b>. Merk dir, was <b>vorgegeben</b> ist: Maximum = Input fest, Minimum = Output fest.",
+"<b>Produktivität ist mengenmäßig</b>, Wirtschaftlichkeit wertmäßig (€). Diese Verwechslung kommt oft vor.",
+"Lückentexte: Cassel-Definition des Wirtschaftens wörtlich kennen: „knappe Güter … geplant … möglichst vorteilhaft“.",
+"Offene Frage „Kritisieren Sie den Homo oeconomicus“: mindestens <b>drei Kritikpunkte</b> mit Beispiel nennen.",
+"Zielbeziehungen: Zu jeder Beziehung ein <b>eigenes Beispiel</b> parat haben, die Folie zeigt nur die Kurven.",
+"Die E-Klausur ABWL hat 50 Punkte: 25 für Wissen (MC, Lückentext) und 25 für Anwenden (offene Fragen, Rechnungen)."
+],
+"spick": [
+"VWL = Vogelperspektive (gesamtwirtschaftlich) · BWL = Froschperspektive (einzelwirtschaftlich)",
+"BWL-Gliederung: institutionell (Allgemeine/Spezielle) · funktionell (Funktionen) · genetisch (Gründung → Umsatz → Liquidation)",
+"Wirtschaften (Cassel 1923): knappe Güter geplant einsetzen für möglichst vorteilhafte Bedürfnisbefriedigung",
+"Maximum: Input fest · Minimum: Output fest · Optimum: beides offen",
+"Homo oeconomicus: rational, Nutzenmaximierer, vollständig informiert, Modell mit Kritikpunkten",
+"Stakeholder: Eigentümer, Management, Mitarbeitende, Kapitalgeber, Kunden, Zulieferer, Wettbewerber, Staat",
+"Haushalte = Eigenbedarf · Unternehmen = Fremdbedarf",
+"Sachgüter: Produktionsgüter (Potenzial-/Repetierfaktoren), Konsumgüter (Gebrauchs-/Verbrauchsgüter) · immateriell: Dienstleistungen, Rechte",
+"Freie Güter: nicht knapp, kein Preis (Luft)",
+"Formalziele: Produktivität (Menge/Menge), Wirtschaftlichkeit (Ertrag/Aufwand), Rentabilität (Gewinn/Kapital)",
+"Sachziele: Leistung, Finanzen, Führung/Organisation, Soziales/Ökologie",
+"Zielbeziehungen: komplementär ↗ · konkurrierend ↘ · indifferent ⟂"
+],
+"vok": [
+{
+"b": "Wirtschaften",
+"d": "Geplanter Einsatz knapper Güter zur möglichst vorteilhaften Bedürfnisbefriedigung"
+},
+{
+"b": "Maximumprinzip",
+"d": "Mit gegebenem Input maximalen Output erzielen"
+},
+{
+"b": "Minimumprinzip",
+"d": "Gegebenen Output mit minimalem Input erreichen"
+},
+{
+"b": "Optimumprinzip",
+"d": "Optimales Verhältnis von Input und Output, wenn keins von beiden vorgegeben ist"
+},
+{
+"b": "Homo oeconomicus",
+"d": "Modellmensch: rational, nutzenmaximierend, vollständig informiert"
+},
+{
+"b": "Stakeholder",
+"d": "Anspruchsgruppe mit Interesse am Unternehmen (z. B. Mitarbeitende, Kunden, Staat)"
+},
+{
+"b": "Shareholder",
+"d": "Anteilseigner/Eigentümer des Unternehmens"
+},
+{
+"b": "Potenzialfaktor",
+"d": "Produktionsgut, das mehrfach genutzt wird (Maschine, Gebäude)"
+},
+{
+"b": "Repetierfaktor",
+"d": "Produktionsgut, das im Prozess verbraucht wird (Werkstoffe)"
+},
+{
+"b": "Freies Gut",
+"d": "Nicht knappes Gut ohne Preis (z. B. Luft)"
+},
+{
+"b": "Formalziel",
+"d": "Erfolgsziel: Produktivität, Wirtschaftlichkeit, Rentabilität, Gewinn"
+},
+{
+"b": "Sachziel",
+"d": "Inhaltliches Ziel: was produziert wird, Finanz-, Organisations-, soziale/ökologische Ziele"
+},
+{
+"b": "Komplementäre Ziele",
+"d": "Die Erfüllung des einen Ziels fördert das andere"
+},
+{
+"b": "Konkurrierende Ziele",
+"d": "Die Erfüllung des einen Ziels beeinträchtigt das andere"
+},
+{
+"b": "Indifferente Ziele",
+"d": "Ziele beeinflussen sich gegenseitig nicht"
+}
+],
+"quiz": [
+{
+"id": "q1",
+"q": "Ein Unternehmen will eine fest vorgegebene Menge von 5.000 Stück mit möglichst geringen Kosten herstellen. Welches Prinzip ist das?",
+"o": [
+"Minimumprinzip",
+"Maximumprinzip",
+"Optimumprinzip",
+"Homo-oeconomicus-Prinzip"
+],
+"a": 0,
+"why": "Der Output (5.000 Stück) ist vorgegeben, gesucht ist der minimale Input (Kosten). Das ist das Minimumprinzip.",
+"no": [
+"",
+"Beim Maximumprinzip ist der Input vorgegeben und der Output soll maximal werden.",
+"Beim Optimumprinzip ist weder Input noch Output vorgegeben.",
+"Den Begriff gibt es nicht. Der Homo oeconomicus ist ein Menschenbild, kein Prinzip."
+],
+"ex": "Ein festes Ziel „Klausur bestehen“ mit möglichst wenig Lernstunden ist das Minimumprinzip.",
+"merk": "Minimum: Ziel steht, Aufwand runter. Maximum: Aufwand steht, Ergebnis rauf."
+},
+{
+"id": "q2",
+"q": "Wie lautet die Formel für die Wirtschaftlichkeit?",
+"o": [
+"Ertrag ÷ Aufwand",
+"Outputmenge ÷ Inputmenge",
+"Gewinn ÷ Kapital × 100 %",
+"Umsatz − Kosten"
+],
+"a": 0,
+"why": "Wirtschaftlichkeit ist eine wertmäßige Größe: Ertrag geteilt durch Aufwand (oder Leistung durch Kosten). Ein Wert über 1 bedeutet wirtschaftliches Arbeiten.",
+"no": [
+"",
+"Das ist die Produktivität, eine mengenmäßige Kennzahl.",
+"Das ist die Rentabilität.",
+"Das ist (vereinfacht) der Gewinn, keine Verhältniszahl."
+],
+"ex": "Ertrag 60.000 €, Aufwand 48.000 € ergibt eine Wirtschaftlichkeit von 1,25.",
+"merk": "Produktivität = Stück, Wirtschaftlichkeit = Euro, Rentabilität = Prozent aufs Kapital."
+},
+{
+"id": "q3",
+"q": "Ein Café erzielt 15.000 € Gewinn bei 120.000 € eingesetztem Kapital. Wie hoch ist die Rentabilität?",
+"o": [
+"12,5 %",
+"8 %",
+"1,25",
+"125 %"
+],
+"a": 0,
+"why": "Rentabilität = Gewinn ÷ Kapital × 100 % = 15.000 ÷ 120.000 × 100 % = 12,5 %.",
+"no": [
+"",
+"Gerechnet wurde 120.000 ÷ 15.000, aber umgedreht und ohne Prozentrechnung. Der Gewinn gehört in den Zähler.",
+"Ohne × 100 % und mit falscher Kommastelle: 15.000 ÷ 120.000 = 0,125, nicht 1,25.",
+"Das wäre der zehnfache Wert. Hier ist ein Kommafehler passiert."
+],
+"ex": "Bei 12,5 % Rentabilität verzinst sich jeder investierte Euro mit 12,5 Cent pro Jahr.",
+"merk": "Rentabilität: Gewinn oben, Kapital unten, mal 100."
+},
+{
+"id": "q4",
+"q": "Was beschreibt die BWL im Unterschied zur VWL?",
+"o": [
+"Einzelwirtschaftliche Prozesse in Betrieben und Haushalten",
+"Gesamtwirtschaftliche Zusammenhänge wie Konjunktur und Geldpolitik",
+"Naturgesetzliche Abläufe in der Produktion",
+"Philosophische Grundfragen des Wirtschaftens"
+],
+"a": 0,
+"why": "Die BWL betrachtet einzelne Wirtschaftseinheiten wie Betriebe und Haushalte (Froschperspektive). Die VWL schaut auf die Gesamtwirtschaft (Vogelperspektive).",
+"no": [
+"",
+"Das ist die VWL (Vogelperspektive).",
+"Das ist Gegenstand der Naturwissenschaften.",
+"Das gehört zu den Metawissenschaften (z. B. Philosophie)."
+],
+"ex": "„Wie hoch ist die Inflation in Deutschland?“ ist VWL. „Wie kalkuliert die Bäckerei ihre Brötchenpreise?“ ist BWL.",
+"merk": "Frosch = Betrieb, Vogel = Volkswirtschaft."
+},
+{
+"id": "q5",
+"q": "Eine Maschine in einer Schreinerei, die jahrelang genutzt wird, ist ein …",
+"o": [
+"Potenzialfaktor",
+"Repetierfaktor",
+"Verbrauchsgut",
+"Freies Gut"
+],
+"a": 0,
+"why": "Potenzialfaktoren sind Produktionsgüter, die nicht im Prozess untergehen, sondern ihr Nutzungspotenzial über längere Zeit abgeben, z. B. Maschinen und Gebäude.",
+"no": [
+"",
+"Repetierfaktoren werden verbraucht, z. B. Holz oder Leim.",
+"Verbrauchsgüter sind Konsumgüter für private Haushalte (z. B. Lebensmittel).",
+"Freie Güter sind nicht knapp und haben keinen Preis. Eine Maschine kostet Geld."
+],
+"ex": "Säge = Potenzialfaktor, Holzbretter = Repetierfaktor.",
+"merk": "Potenzial = bleibt da, Repetier = wird verbraucht (und muss „wiederholt“ beschafft werden)."
+},
+{
+"id": "q6",
+"q": "Welche Ziele gehören zu den Formalzielen (Erfolgszielen)?",
+"o": [
+"Produktivität, Wirtschaftlichkeit, Rentabilität",
+"Marktanteil, Produktqualität, Sortiment",
+"Liquidität, Kapitalbeschaffung, Kapitalstruktur",
+"Mitarbeiterzufriedenheit, Umweltschutz, Image"
+],
+"a": 0,
+"why": "Formalziele messen den Erfolg des Wirtschaftens: Produktivität, Wirtschaftlichkeit, Rentabilität und Gewinn. Alle anderen genannten Ziele sind Sachziele.",
+"no": [
+"",
+"Das sind Leistungsziele, also Sachziele.",
+"Das sind Finanzziele, also Sachziele.",
+"Das sind soziale Ziele, also Sachziele."
+],
+"ex": "„10 % Rendite“ ist ein Formalziel. „Neues veganes Produkt einführen“ ist ein Sachziel.",
+"merk": "Formal = Zahl für den Erfolg, Sach = Inhalt der Tätigkeit."
+},
+{
+"id": "q7",
+"q": "Mehr Kundenservice steigert die Kundenzufriedenheit und damit den Umsatz. Welche Zielbeziehung liegt vor?",
+"o": [
+"Komplementär",
+"Konkurrierend",
+"Indifferent",
+"Hierarchisch"
+],
+"a": 0,
+"why": "Wenn die Erfüllung des einen Ziels das andere fördert, sind die Ziele komplementär (Kurve steigt).",
+"no": [
+"",
+"Konkurrierend wäre es, wenn das eine Ziel auf Kosten des anderen geht.",
+"Indifferent heißt, die Ziele beeinflussen sich gar nicht.",
+"Hierarchie beschreibt Haupt- und Nebenziele, keine Zielbeziehung."
+],
+"ex": "Konkurrierend dagegen: Kosten senken vs. Service ausbauen.",
+"merk": "Komplementär = Hand in Hand, konkurrierend = Tauziehen, indifferent = egal."
+},
+{
+"id": "q8",
+"q": "Welche Eigenschaft gehört NICHT zum Modell des Homo oeconomicus?",
+"o": [
+"Er verzichtet aus Rücksicht auf andere auf Nutzen",
+"Er handelt stets rational",
+"Er maximiert seinen eigenen Nutzen",
+"Er kennt alle Handlungsmöglichkeiten"
+],
+"a": 0,
+"why": "Der Homo oeconomicus ist eigennützig, rational, nutzenmaximierend und vollständig informiert. Uneigennütziges Handeln passt nicht zum Modell, und genau das ist ein Kritikpunkt.",
+"no": [
+"",
+"Rationalität ist eine Kernannahme.",
+"Nutzenmaximierung ist eine Kernannahme.",
+"Vollständige Information ist eine Kernannahme."
+],
+"ex": "Echte Menschen spenden, sind fair oder kaufen aus Gewohnheit. Das erklärt das Modell nicht.",
+"merk": "Homo oeconomicus = rational, egoistisch, allwissend. In Wirklichkeit ist kein Mensch so."
+},
+{
+"id": "q9",
+"q": "Was sind freie Güter?",
+"o": [
+"Güter, die nicht knapp sind und keinen Preis haben",
+"Güter, die der Staat kostenlos an Bürger verteilt",
+"Dienstleistungen, für die keine Rechnung gestellt wird",
+"Güter, die keinem Unternehmen und keinem Haushalt gehören"
+],
+"a": 0,
+"why": "Freie Güter stehen in so großer Menge zur Verfügung, dass sie nicht knapp sind. Deshalb haben sie keinen Preis, und es wird mit ihnen nicht gewirtschaftet (z. B. Luft). Wirtschaftsgüter dagegen sind knapp.",
+"no": [
+"",
+"Auch kostenlose staatliche Leistungen sind knapp (sie kosten Steuergeld), also Wirtschaftsgüter.",
+"Dienstleistungen sind immaterielle Wirtschaftsgüter.",
+"Eigentum ist nicht das Kriterium, sondern Knappheit."
+],
+"ex": "Luft am Strand ist frei. Druckluft für die Werkstatt ist ein knappes Wirtschaftsgut.",
+"merk": "Frei = nicht knapp = kein Preis."
+},
+{
+"id": "q10",
+"q": "Welche Gliederung der BWL ordnet nach den Lebensphasen eines Unternehmens (Gründung, Umsatz, Liquidation)?",
+"o": [
+"Genetische Gliederung",
+"Funktionelle Gliederung",
+"Institutionelle Gliederung",
+"Hierarchische Gliederung"
+],
+"a": 0,
+"why": "Die genetische Gliederung folgt dem „Lebenslauf“ eines Betriebs: Gründungsphase, Umsatz- bzw. Betriebsphase, Liquidationsphase.",
+"no": [
+"",
+"Die funktionelle Gliederung ordnet nach betrieblichen Funktionen (Produktion, Marketing …).",
+"Die institutionelle Gliederung unterscheidet allgemeine und spezielle BWL (Branchen).",
+"Eine hierarchische Gliederung der BWL gibt es auf der Folie nicht."
+],
+"ex": "Ein Start-up beschäftigt sich zuerst mit Gründungsfragen (Rechtsform, Finanzierung). Das ist die genetische Sicht.",
+"merk": "Genetisch = Geburt, Leben, Ende des Unternehmens."
+},
+{
+"id": "q11",
+"q": "Was erhalten private Haushalte im Wirtschaftskreislauf für die Bereitstellung von Arbeit, Boden und Kapital?",
+"o": [
+"Einkommen",
+"Konsumgüter",
+"Steuern",
+"Verkaufserlöse"
+],
+"a": 0,
+"why": "Haushalte stellen den Unternehmen Produktionsfaktoren bereit und erhalten dafür Einkommen (Lohn, Miete/Pacht, Zinsen). Mit diesem Einkommen kaufen sie Konsumgüter, und dafür erhalten die Unternehmen Verkaufserlöse.",
+"no": [
+"",
+"Konsumgüter kaufen die Haushalte mit ihrem Einkommen. Sie sind kein Entgelt für die Faktoren.",
+"Steuern zahlen Haushalte an den Staat, sie erhalten sie nicht.",
+"Verkaufserlöse erhalten die Unternehmen."
+],
+"ex": "Du jobbst im Café (Arbeit) und bekommst Lohn (Einkommen). Davon kaufst du Kaffee (Konsum), und das Café erzielt Erlöse.",
+"merk": "Faktoren gegen Einkommen, Güter gegen Erlöse."
+},
+{
+"id": "q12",
+"q": "Wer zählt nach dem Stakeholder-Ansatz zu den Anspruchsgruppen eines Unternehmens?",
+"o": [
+"Mitarbeitende, Kunden, Zulieferer, Staat u. a.",
+"Nur die Eigentümer (Shareholder)",
+"Nur Kunden und Lieferanten",
+"Nur Management und Aufsichtsrat"
+],
+"a": 0,
+"why": "Nach dem Stakeholder-Ansatz haben viele Gruppen Ansprüche an das Unternehmen: Eigentümer, Management, Mitarbeitende, Kapitalgeber, Kunden, Zulieferer, Wettbewerber und Staat.",
+"no": [
+"",
+"Das wäre der Shareholder-Ansatz. Der Stakeholder-Ansatz geht gerade darüber hinaus.",
+"Kunden und Lieferanten gehören dazu, aber nicht nur sie: auch Mitarbeitende, Kapitalgeber, Staat usw.",
+"Das Management ist eine Anspruchsgruppe unter vielen."
+],
+"ex": "Ein Werk soll schließen: Betroffen sind Eigentümer, Mitarbeitende, Zulieferer, Stadt (Steuern) und Kunden.",
+"merk": "Shareholder = Eigentümer, Stakeholder = alle, die betroffen sind."
+}
+]
+}

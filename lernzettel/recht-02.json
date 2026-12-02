@@ -1,0 +1,355 @@
+{
+"id": "recht-02",
+"subj": "recht",
+"topic": "Das BGB: Grundgedanken, Aufbau & Normarten",
+"title": "Das BGB: Grundgedanken, Aufbau & Normarten",
+"quelle": "Skript Recht · Teil 1, Abschnitt 1, Kapitel 2 · Skriptseiten 6–12",
+"kurz": "<p>Das BGB ist das Werkzeug für fast alle Fälle im Zivilrecht. Hier lernst du, <b>welche Ideen dahinterstehen</b> (Privatautonomie, sozialer Ausgleich, Vertrauensschutz), <b>wie es aufgebaut ist</b> (5 Bücher, Ausklammerung, Verweisung) und <b>welche Arten von Normen</b> es gibt. Am wichtigsten ist der Unterschied zwischen <b>Anspruchsgrundlage, Einwendung und Einrede</b>, denn damit arbeitest du in jedem Fall.</p>",
+"abschnitte": [
+{
+"h": "1. Geschichte",
+"html": "<p>In Deutschland herrschte jahrhundertelang <b>Rechtszersplitterung</b>: In verschiedenen Gebieten galt unterschiedliches Recht. Der Reichstag beschloss das BGB <b>1896</b>, in Kraft trat es am <b>1. Januar 1900</b>.</p>"
+},
+{
+"h": "2. Drei Grundgedanken des BGB",
+"html": "<p><b>I. Privatautonomie</b>: Die Bürger regeln ihre Angelegenheiten <b>selbst, ohne staatliche Bevormundung</b>. Der Staat stellt nur die „Werkzeuge“ bereit. Die Idee stammt aus dem wirtschaftlichen Liberalismus. Wichtigste Ausprägung ist die <b>Vertragsfreiheit</b>:</p><div class='scroll'><table><tr><th>Freiheit</th><th>Inhalt</th><th>Grenze/Ausnahme</th></tr><tr><td><b>Abschlussfreiheit</b></td><td>Ob und mit wem ich einen Vertrag schließe</td><td>Setzt Wettbewerb voraus. Bei Monopolen (z. B. Verkehrsmittel) oft <b>Abschlusszwang</b></td></tr><tr><td><b>Inhalts- und Gestaltungsfreiheit</b></td><td>Was im Vertrag steht</td><td><b>§ 134</b> (gesetzliches Verbot), <b>§ 138</b> (Sittenwidrigkeit)</td></tr><tr><td><b>Formfreiheit</b></td><td>Verträge auch mündlich oder per Handschlag</td><td>Wenn das Gesetz eine Form vorschreibt</td></tr></table></div><p><b>II. Sozialer Ausgleich</b>: Reine Privatautonomie kann bei ungleichen Kräften zu unbilligen Ergebnissen führen. Beispiele:</p><ul><li>Vertragsfreiheit, aber <b>Minderjährigenschutz</b></li><li><b>Eigentumsfreiheit (§ 903)</b>, aber nur soweit Gesetz und Rechte Dritter nicht entgegenstehen (<b>§ 904</b>, Notstand)</li><li><b>Testierfreiheit</b>, aber <b>Pflichtteilsrecht</b> der Abkömmlinge</li></ul><p><b>III. Vertrauensschutz</b>: z. B. <b>gutgläubiger Erwerb vom Nichtberechtigten</b>. Wer etwas kauft, darf grundsätzlich darauf vertrauen, dass der Besitzer zur Übereignung berechtigt ist.</p>"
+},
+{
+"h": "3. Die fünf Bücher des BGB",
+"html": "<div class='scroll'><table><tr><th>Buch</th><th>§§</th><th>Worum geht's?</th></tr><tr><td>1. Allgemeiner Teil (AT)</td><td>1–240</td><td>Regeln, die für <b>alle</b> Bücher gelten, z. B. wie Verträge zustande kommen (§§ 145 ff.)</td></tr><tr><td>2. Schuldrecht</td><td>241–853</td><td>Beziehungen <b>Gläubiger – Schuldner</b>: aus Vertrag (z. B. Kauf) oder aus Gesetz (z. B. § 823)</td></tr><tr><td>3. Sachenrecht</td><td>854–1296</td><td>Person – <b>Sache</b>: Besitz (tatsächlich), Eigentum (rechtlich), Hypothek, Grundschuld, Pfandrecht</td></tr><tr><td>4. Familienrecht</td><td>1297–1921</td><td>Ehe und Familie</td></tr><tr><td>5. Erbrecht</td><td>1922–2385</td><td>Vermögensrechtliche Folgen des Todes</td></tr></table></div><p class='tiny'>Hinweis: Im Skript steht beim Familienrecht „§§ 1297–1991“. Das ist ein Tippfehler, denn das Erbrecht beginnt schon mit § 1922.</p>"
+},
+{
+"h": "4. Aufbautechniken: Ausklammerung & Verweisung",
+"html": "<p>Der Gesetzgeber wollte das BGB nicht unnötig aufblähen.</p><ul><li><b>Ausklammerung</b>: Vom <b>Allgemeinen zum Besonderen</b>. Gemeinsamkeiten werden „vor die Klammer gezogen“, z. B. steht im AT, <b>wie</b> ein Vertrag zustande kommt. Die einzelnen Vertragstypen (Kauf, Miete …) stehen im Schuldrecht. Das funktioniert auch innerhalb eines Buches: Der Besitz wird im Sachenrecht vorab für bewegliche und unbewegliche Sachen geregelt.</li><li><b>Verweisung</b>: Um Wiederholungen zu vermeiden, verweisen Normen auf andere. Beispiel: § 326 Abs. 4 verweist aufs Rücktrittsrecht.</li></ul><p><b>Merke: Die speziellere Norm verdrängt die allgemeine.</b></p>"
+},
+{
+"h": "5. Arten von Normen",
+"html": "<div class='scroll'><table><tr><th>Begriffspaar</th><th>Bedeutung</th><th>Beispiel</th></tr><tr><td><b>Vermögensrechte</b> / Nichtvermögensrechte</td><td>Das BGB regelt vor allem Vermögensverhältnisse, teils auch nicht-vermögensrechtliche Positionen</td><td>Vertragsrecht / <b>Namensrecht § 12</b></td></tr><tr><td><b>Strenges Recht</b></td><td>Fester Tatbestand → feste Rechtsfolge, <b>keine Wertung</b></td><td><b>§ 2</b>: Volljährig mit 18</td></tr><tr><td><b>Billiges Recht</b></td><td>Lässt <b>Wertungsspielraum</b></td><td>Treu und Glauben <b>§§ 157, 242</b>; gute Sitten <b>§§ 138, 826</b></td></tr><tr><td><b>Zwingendes Recht</b></td><td>Darf vertraglich <b>nicht</b> abgeändert werden, schränkt die Vertragsfreiheit ein</td><td>Formvorschriften, z. B. <b>Grundstückskauf notariell (§ 311b Abs. 1)</b>; Folge eines Formverstoßes: § 125; Schutz Schwächerer</td></tr><tr><td><b>Nachgiebiges Recht</b></td><td>Parteien dürfen abweichen. Das Gesetz füllt nur Lücken im Vertrag</td><td><b>Mängelrechte §§ 434 ff.</b> können beim Gebrauchtwagen ausgeschlossen werden, außer bei <b>Arglist</b></td></tr></table></div><p>Zweck der Formvorschriften: <b>Beweissicherung</b> und <b>Schutz vor Übereilung</b>.</p>"
+},
+{
+"h": "6. Anspruchsgrundlage, Einwendung, Einrede, Definitionsnorm",
+"html": "<p><b>Ohne Anspruchsgrundlage kein Anspruch!</b> Eine Anspruchsgrundlage ist eine Norm, nach der <b>A von B etwas verlangen kann</b> (Zahlung, Schadensersatz, Herausgabe). Vor Gericht muss der Anspruchsteller ihre Voraussetzungen beweisen. Ein Anspruch kann sich aus mehreren Anspruchsgrundlagen ergeben.</p><div class='scroll'><table><tr><th>Normart</th><th>Wirkung</th><th>Beispiel</th></tr><tr><td><b>Anspruchsgrundlage</b></td><td>„A kann von B … verlangen“</td><td><b>§ 433</b> (Kaufpreis/Übereignung), <b>§ 823</b> (Schadensersatz)</td></tr><tr><td><b>Einwendung, rechtshindernd</b></td><td>Anspruch <b>entsteht gar nicht</b></td><td><b>§ 104</b> (Geschäftsunfähigkeit)</td></tr><tr><td><b>Einwendung, rechtsvernichtend</b></td><td>Anspruch <b>erlischt</b></td><td><b>§ 362</b> (Erfüllung)</td></tr><tr><td><b>Einrede, dauernd</b></td><td>Leistungsverweigerungsrecht auf Dauer</td><td><b>§ 214</b> (Verjährung)</td></tr><tr><td><b>Einrede, vorübergehend</b></td><td>Leistungsverweigerungsrecht auf Zeit</td><td><b>§ 320</b> (Zug um Zug)</td></tr><tr><td><b>Definitionsnorm</b></td><td>Definiert einen Begriff</td><td><b>§ 90</b>: Sachen sind körperliche Gegenstände</td></tr></table></div><p><b>Unterschied in einem Satz:</b> Eine <b>Einwendung</b> verhindert oder beseitigt den Anspruch. Bei einer <b>Einrede</b> besteht der Anspruch weiter, der Schuldner darf aber die Leistung verweigern, wenn er sich darauf beruft.</p>"
+}
+],
+"beispiele": [
+{
+"h": "Anspruchsprüfung im Mini-Fall",
+"html": "Verkäufer V verlangt von Studentin S 300 € Kaufpreis für ein Rad. <b>Anspruchsgrundlage: § 433 Abs. 2 BGB.</b> S war bei Vertragsschluss geschäftsunfähig? Dann greift die <b>Einwendung § 104 (mit § 105)</b>, der Anspruch ist nie entstanden. S hat schon bezahlt? Dann ist der Anspruch durch <b>Erfüllung, § 362</b>, erloschen. Ist die Forderung verjährt, kann S die <b>Einrede § 214</b> erheben und muss nicht zahlen."
+},
+{
+"h": "Zwingend oder nachgiebig?",
+"html": "Zwei Freunde schließen einen Grundstückskaufvertrag per WhatsApp: <b>formnichtig</b>, denn § 311b Abs. 1 ist zwingend (notarielle Beurkundung), die Folge regelt § 125. Beim privaten Gebrauchtwagenkauf „gekauft wie gesehen“: zulässiger Gewährleistungsausschluss (nachgiebiges Recht), <b>außer</b> der Verkäufer hat einen Mangel arglistig verschwiegen."
+}
+],
+"tipps": [
+"Jede Fallprüfung beginnt mit der Frage: <b>Wer will was von wem woraus?</b> Das „woraus“ ist die Anspruchsgrundlage.",
+"Einwendung vs. Einrede sauber trennen. <b>Verjährung (§ 214) ist eine Einrede</b>: Der Schuldner muss sich darauf berufen.",
+"Die Paragrafenbeispiele aus der Vorlesungsübung kennen: <b>§ 433, § 823, § 104, § 362, § 214, § 320, § 90</b>, und jeweils sagen können, welche Normart das ist.",
+"Bei „Vertragsfreiheit“ immer die <b>drei Ausprägungen</b> und ihre Grenzen nennen (§§ 134, 138, Formvorschriften, Abschlusszwang).",
+"Die fünf Bücher mit Reihenfolge kennen: <b>AT, Schuldrecht, Sachenrecht, Familienrecht, Erbrecht</b>."
+],
+"spick": [
+"BGB: 1896 beschlossen, in Kraft 1.1.1900",
+"Privatautonomie → Vertragsfreiheit: Abschluss, Inhalt (Grenze §§ 134, 138), Form",
+"Sozialer Ausgleich: Minderjährigenschutz, § 903/904, Pflichtteil · Vertrauensschutz: gutgläubiger Erwerb",
+"5 Bücher: AT (1–240) · SchuldR (241–853) · SachenR (854–1296) · FamR (1297–1921) · ErbR (1922–2385)",
+"Ausklammerung = Allgemeines vor die Klammer · Verweisung = Norm verweist auf andere · speziell vor allgemein",
+"Strenges Recht § 2 · billiges Recht §§ 157, 242, 138, 826",
+"Zwingend: § 311b, § 125 · nachgiebig: §§ 434 ff. (außer Arglist)",
+"Anspruchsgrundlage §§ 433, 823",
+"Einwendung: hindernd § 104, vernichtend § 362 · Einrede: dauernd § 214, vorübergehend § 320",
+"Definitionsnorm § 90 (Sache = körperlicher Gegenstand)"
+],
+"vok": [
+{
+"b": "Privatautonomie",
+"d": "Freiheit, die eigenen Rechtsverhältnisse selbst zu gestalten"
+},
+{
+"b": "Abschlussfreiheit",
+"d": "Freiheit zu entscheiden, ob und mit wem man einen Vertrag schließt"
+},
+{
+"b": "Abschlusszwang",
+"d": "Pflicht (meist von Monopolisten), einen Vertrag zu schließen"
+},
+{
+"b": "Gutgläubiger Erwerb",
+"d": "Eigentumserwerb vom Nichtberechtigten im Vertrauen auf dessen Berechtigung"
+},
+{
+"b": "Ausklammerung",
+"d": "Gesetzestechnik: Gemeinsame Regeln stehen allgemein vorn"
+},
+{
+"b": "Lex specialis",
+"d": "Die speziellere Norm verdrängt die allgemeinere"
+},
+{
+"b": "Zwingendes Recht",
+"d": "Gesetzesregeln, von denen vertraglich nicht abgewichen werden darf"
+},
+{
+"b": "Nachgiebiges (dispositives) Recht",
+"d": "Gesetzesregeln, die vertraglich abbedungen werden können"
+},
+{
+"b": "Anspruchsgrundlage",
+"d": "Norm, aus der sich ergibt, dass A von B etwas verlangen kann"
+},
+{
+"b": "Einwendung",
+"d": "Gegenrecht, das einen Anspruch verhindert (rechtshindernd) oder vernichtet (rechtsvernichtend)"
+},
+{
+"b": "Einrede",
+"d": "Leistungsverweigerungsrecht, Anspruch bleibt bestehen (z. B. Verjährung)"
+},
+{
+"b": "Definitionsnorm",
+"d": "Norm, die einen Gesetzesbegriff erklärt (z. B. § 90 Sache)"
+}
+],
+"quiz": [
+{
+"id": "q1",
+"q": "Was ist eine Anspruchsgrundlage?",
+"o": [
+"Eine Norm, nach der A von B etwas verlangen kann",
+"Eine Norm, die einen Gesetzesbegriff definiert",
+"Ein Recht, die geschuldete Leistung zu verweigern",
+"Eine Vorschrift, die einen Anspruch erlöschen lässt"
+],
+"a": 0,
+"why": "Auf der Rechtsfolgenseite einer Anspruchsgrundlage steht, dass A von B etwas verlangen kann, z. B. Zahlung, Schadensersatz oder Herausgabe. Ohne Anspruchsgrundlage gibt es keinen Anspruch.",
+"no": [
+"",
+"Das ist eine Definitionsnorm, z. B. § 90.",
+"Das ist eine Einrede, z. B. § 214 oder § 320.",
+"Das ist eine rechtsvernichtende Einwendung, z. B. § 362."
+],
+"ex": "§ 433 Abs. 2 BGB: Der Verkäufer kann vom Käufer Zahlung des Kaufpreises verlangen.",
+"merk": "Ohne Anspruchsgrundlage kein Anspruch: Wer will was von wem woraus?"
+},
+{
+"id": "q2",
+"q": "Ordne § 362 BGB (Erfüllung) richtig ein.",
+"o": [
+"Rechtsvernichtende Einwendung",
+"Anspruchsgrundlage des Gläubigers",
+"Dauernde Einrede des Schuldners",
+"Definitionsnorm im Allgemeinen Teil"
+],
+"a": 0,
+"why": "Mit der Erfüllung, also wenn die geschuldete Leistung bewirkt wird, erlischt das Schuldverhältnis. Der Anspruch hat zwar bestanden, wird aber vernichtet. Das ist eine rechtsvernichtende Einwendung.",
+"no": [
+"",
+"§ 362 gibt niemandem einen Anspruch, sondern beendet einen.",
+"Eine Einrede lässt den Anspruch bestehen. Nach Erfüllung ist er aber weg.",
+"§ 362 definiert keinen Begriff."
+],
+"ex": "Du zahlst die Handyrechnung. Damit ist der Zahlungsanspruch des Anbieters erloschen.",
+"merk": "Erfüllung = Anspruch erledigt = rechtsvernichtend."
+},
+{
+"id": "q3",
+"q": "Was ist der Kernunterschied zwischen Einwendung und Einrede?",
+"o": [
+"Bei der Einrede bleibt der Anspruch bestehen, ist aber nicht durchsetzbar",
+"Einreden verhindern, dass ein Anspruch überhaupt entsteht",
+"Einwendungen gibt es nur im Strafrecht, Einreden im Zivilrecht",
+"Es gibt keinen Unterschied, beide Begriffe meinen dasselbe"
+],
+"a": 0,
+"why": "Einwendungen verhindern die Entstehung des Anspruchs (z. B. § 104) oder vernichten ihn (z. B. § 362). Einreden geben nur ein Leistungsverweigerungsrecht, dauernd (z. B. Verjährung, § 214) oder vorübergehend (z. B. § 320). Der Anspruch bleibt bestehen.",
+"no": [
+"",
+"Das beschreibt die rechtshindernde Einwendung.",
+"Einwendungen und Einreden sind zivilrechtliche Gegenrechte.",
+"Der Unterschied ist klausurrelevant: Eine Einrede muss man geltend machen."
+],
+"ex": "Eine verjährte Forderung besteht noch. Erst wenn der Schuldner sich auf Verjährung beruft, muss er nicht zahlen. Zahlt er trotzdem, kann er das Geld nicht zurückverlangen.",
+"merk": "Einwendung: Anspruch weg. Einrede: Anspruch da, aber „ich zahl nicht“."
+},
+{
+"id": "q4",
+"q": "Welche Freiheit gehört NICHT zur Vertragsfreiheit des BGB?",
+"o": [
+"Strafbefugnis gegenüber dem Vertragspartner",
+"Abschlussfreiheit (ob und mit wem)",
+"Inhalts- und Gestaltungsfreiheit (was)",
+"Formfreiheit (wie, z. B. mündlich)"
+],
+"a": 0,
+"why": "Die Vertragsfreiheit umfasst drei Ausprägungen: Abschlussfreiheit (ob und mit wem), Inhalts- und Gestaltungsfreiheit (was) und Formfreiheit (wie). Strafen verhängt nur der Staat.",
+"no": [
+"",
+"Die Abschlussfreiheit gehört dazu: ob und mit wem man einen Vertrag schließt.",
+"Inhaltsfreiheit gehört dazu, begrenzt durch §§ 134, 138.",
+"Formfreiheit gehört dazu, außer das Gesetz schreibt eine Form vor."
+],
+"ex": "Du entscheidest, ob du dein Rad an Lisa oder Tom verkaufst (Abschluss), zu welchem Preis (Inhalt) und ob per Handschlag oder schriftlich (Form).",
+"merk": "Vertragsfreiheit = ob/mit wem + was + wie."
+},
+{
+"id": "q5",
+"q": "In welchem Buch des BGB ist geregelt, wie ein Vertrag zustande kommt (§§ 145 ff.)?",
+"o": [
+"Im Allgemeinen Teil",
+"Im Schuldrecht",
+"Im Sachenrecht",
+"Im Handelsgesetzbuch"
+],
+"a": 0,
+"why": "Durch die Ausklammerungstechnik ist der Vertragsschluss für alle Verträge im Allgemeinen Teil geregelt (§§ 145 ff.). Die einzelnen Vertragstypen (Kauf, Miete …) stehen dann im Schuldrecht.",
+"no": [
+"",
+"Im Schuldrecht stehen die Vertragstypen und Pflichten, aber nicht der Vertragsschluss.",
+"Das Sachenrecht regelt Besitz und Eigentum.",
+"Das HGB ist Sonderprivatrecht für Kaufleute, nicht das BGB."
+],
+"ex": "Ob du ein Auto kaufst oder eine Wohnung mietest: Angebot und Annahme prüfst du immer nach §§ 145 ff.",
+"merk": "Vor die Klammer gezogen: Was für alle gilt, steht im AT."
+},
+{
+"id": "q6",
+"q": "§ 2 BGB (Volljährigkeit mit 18) ist ein Beispiel für …",
+"o": [
+"strenges Recht",
+"billiges Recht",
+"nachgiebiges Recht",
+"Gewohnheitsrecht"
+],
+"a": 0,
+"why": "Strenges Recht knüpft an einen fest umrissenen Tatbestand eine feste Rechtsfolge, ohne Wertungsspielraum: 18. Geburtstag, also volljährig. Abweichung unmöglich.",
+"no": [
+"",
+"Billiges Recht lässt Wertung zu, z. B. Treu und Glauben (§ 242).",
+"Nachgiebiges Recht könnten die Parteien abändern. Die Volljährigkeit kann man nicht vereinbaren.",
+"§ 2 ist geschriebenes Recht."
+],
+"ex": "Auch wenn jemand mit 17 sehr reif ist: Volljährig ist er erst mit 18, da gibt es keinen Spielraum.",
+"merk": "Streng = Schalter an/aus. Billig = Drehregler mit Wertung."
+},
+{
+"id": "q7",
+"q": "A und B vereinbaren beim privaten Gebrauchtwagenkauf „unter Ausschluss jeder Gewährleistung“. Ist das zulässig?",
+"o": [
+"Ja – nachgiebiges Recht, außer bei Arglist",
+"Nein – Gewährleistung ist immer zwingend",
+"Ja – ausnahmslos, auch bei Arglist",
+"Nein – Autokäufe brauchen einen Notar"
+],
+"a": 0,
+"why": "Die §§ 434 ff. sind nachgiebiges Recht: Die Parteien dürfen sie ausschließen. Ausnahme: Hat der Verkäufer den Mangel arglistig verschwiegen, hilft ihm der Ausschluss nicht.",
+"no": [
+"",
+"Gerade nicht: Hier dürfen die Parteien abweichen.",
+"Bei Arglist greift der Ausschluss nicht.",
+"Nur Grundstückskäufe brauchen den Notar (§ 311b). Autos kann man formfrei kaufen."
+],
+"ex": "Der Verkäufer weiß, dass der Motor gleich kaputtgeht, sagt es aber nicht: Trotz „gekauft wie gesehen“ hat die Käuferin Mängelrechte.",
+"merk": "Nachgiebig = darf weg, Arglist = darf nie weg."
+},
+{
+"id": "q8",
+"q": "Welcher Grundgedanke des BGB schützt jemanden, der eine Sache vom Nichtberechtigten erwirbt?",
+"o": [
+"Vertrauensschutz",
+"Sozialer Ausgleich",
+"Ausklammerung",
+"Testierfreiheit"
+],
+"a": 0,
+"why": "Der Erwerber darf grundsätzlich darauf vertrauen, dass der Besitzer berechtigt ist, die Sache zu übereignen. Das ist der Vertrauensschutz.",
+"no": [
+"",
+"Sozialer Ausgleich schützt Schwächere, z. B. Minderjährige.",
+"Ausklammerung ist eine Gesetzestechnik, kein Schutzgedanke.",
+"Testierfreiheit ist die Freiheit, ein Testament zu machen."
+],
+"ex": "Du kaufst bei einem Händler ein Rad, das ihm nur geliehen war. Wenn du gutgläubig bist, kannst du trotzdem Eigentum erwerben.",
+"merk": "Vertrauen in den Rechtsschein wird geschützt."
+},
+{
+"id": "q9",
+"q": "Was regelt das Sachenrecht (3. Buch)?",
+"o": [
+"Beziehung Person – Sache (Besitz, Eigentum)",
+"Beziehung Gläubiger – Schuldner (Verträge)",
+"Vermögensfolgen des Todes (Erbe, Testament)",
+"Ehe, Verwandtschaft und Familie"
+],
+"a": 0,
+"why": "Im Sachenrecht (§§ 854–1296) geht es um tatsächliche Sachherrschaft (Besitz), rechtliche Sachherrschaft (Eigentum) und beschränkt dingliche Rechte wie Hypothek, Grundschuld oder Pfandrecht.",
+"no": [
+"",
+"Das ist das Schuldrecht (2. Buch).",
+"Das ist das Erbrecht (5. Buch).",
+"Das ist das Familienrecht (4. Buch)."
+],
+"ex": "Deine Mitbewohnerin hat dein Buch (Besitz), es gehört aber dir (Eigentum).",
+"merk": "Besitz = haben, Eigentum = gehören."
+},
+{
+"id": "q10",
+"q": "Warum gibt es zwingende Formvorschriften wie die notarielle Beurkundung beim Grundstückskauf (§ 311b Abs. 1)?",
+"o": [
+"Beweissicherung und Schutz vor Übereilung",
+"Damit der Staat am Vertrag mitverdient",
+"Weil Grundstücke keine Sachen im Sinne des BGB sind",
+"Weil formlose Grundstücksverträge sittenwidrig sind"
+],
+"a": 0,
+"why": "Formerfordernisse sichern Beweise und schützen die Beteiligten vor Übereilung. Bei so wichtigen Geschäften wie Grundstückskäufen sind sie zwingend: Ohne Form ist der Vertrag nichtig (§ 125).",
+"no": [
+"",
+"Das ist nicht der Zweck der Formvorschrift.",
+"Grundstücke sind Sachen (unbewegliche Sachen).",
+"Ein formloser Vertrag ist formnichtig (§ 125), nicht sittenwidrig (§ 138)."
+],
+"ex": "Ein Hauskauf per Handschlag ist unwirksam. Erst beim Notar wird er wirksam.",
+"merk": "Form = Beweis + Bremse gegen Übereilung."
+},
+{
+"id": "q11",
+"q": "Welche Norm ist eine dauernde Einrede?",
+"o": [
+"§ 214 BGB (Verjährung)",
+"§ 320 BGB (Einrede des nicht erfüllten Vertrags)",
+"§ 104 BGB (Geschäftsunfähigkeit)",
+"§ 823 BGB (Schadensersatz)"
+],
+"a": 0,
+"why": "Nach Eintritt der Verjährung darf der Schuldner die Leistung dauerhaft verweigern (§ 214). Der Anspruch besteht aber fort.",
+"no": [
+"",
+"§ 320 ist eine vorübergehende Einrede: Leistung nur Zug um Zug.",
+"§ 104 ist eine rechtshindernde Einwendung.",
+"§ 823 ist eine Anspruchsgrundlage."
+],
+"ex": "Eine Rechnung von vor vielen Jahren ist verjährt: Du darfst dauerhaft die Zahlung verweigern.",
+"merk": "§ 214 = für immer nein, § 320 = erst wenn du lieferst."
+},
+{
+"id": "q12",
+"q": "Wann trat das BGB in Kraft?",
+"o": [
+"Am 1. Januar 1900",
+"Am 1. Januar 1896",
+"1949 mit dem Grundgesetz",
+"1871 mit der Reichsgründung"
+],
+"a": 0,
+"why": "Der Reichstag beschloss das BGB 1896, in Kraft trat es am 1. Januar 1900. Ziel war, die Rechtszersplitterung im Deutschen Reich zu beenden.",
+"no": [
+"",
+"1896 wurde es beschlossen, aber erst 1900 trat es in Kraft.",
+"Das Grundgesetz ist von 1949, das BGB ist viel älter.",
+"1871 ist die Reichsgründung, ein BGB gab es da noch nicht."
+],
+"ex": "Merkhilfe: Das BGB startete mit dem neuen Jahrhundert.",
+"merk": "1896 beschlossen, 1900 gestartet."
+}
+]
+}
