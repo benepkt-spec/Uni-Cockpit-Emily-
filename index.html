@@ -148,6 +148,7 @@ ol.steps li{margin-bottom:4px}
 
 <script>
 'use strict';
+// CORE-START (wird auch von tools/tagesplan.mjs gelesen)
 /* =====================================================================
    DATEN – Wintersemester 2026/27, 1. Semester
    ===================================================================== */
@@ -241,7 +242,7 @@ const MON = ['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov',
 const fmtShort = s => { const d=pd(s); return `${WD[d.getUTCDay()]} ${String(d.getUTCDate()).padStart(2,'0')}.${String(d.getUTCMonth()+1).padStart(2,'0')}.`; };
 const fmtLong = s => { const d=pd(s); return `${WDL[d.getUTCDay()]}, ${d.getUTCDate()}. ${MON[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 function realToday(){ const n=new Date(); return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`; }
-const urlToday = new URLSearchParams(location.search).get('heute');
+const urlToday = (typeof location!=='undefined') ? new URLSearchParams(location.search).get('heute') : null;
 const today = () => (urlToday && /^\d{4}-\d{2}-\d{2}$/.test(urlToday)) ? urlToday : realToday();
 const range = (a,b) => { const out=[]; for(let s=a; s<=b; s=addDays(s,1)) out.push(s); return out; };
 
@@ -344,6 +345,7 @@ function blockTitles(s, N){
   while (L.length + mid.length + F.length < N) { const t = T[i % T.length]; mid.push({k:'Üben', t:'Aufgaben: '+t}); i++; }
   return L.concat(mid, F);
 }
+// CORE-END
 
 /* =====================================================================
    SPEICHER & SYNC (Zusammenführen pro Feld, nichts wird überschrieben)
