@@ -1,0 +1,230 @@
+{
+"id": "mathe-funk-01",
+"subj": "mathe",
+"topic": "Funktionen, Umkehrfunktion & ökonomische Funktionen",
+"title": "Elementare Funktionen: Grundbegriffe & lineare Funktion",
+"quelle": "Mathe-Skript Teil 2, S. 4–6 · Kurzfassung (ca. 10 Minuten)",
+"kurz": "<p><b>In 10 Minuten:</b> Was eine Funktion ist, wie <b>f(x) = ax + b</b> funktioniert und wie du aus einem Punkt plus Steigung oder aus zwei Punkten die <b>Geradengleichung</b> aufstellst.</p>",
+"abschnitte": [
+{
+"h": "1. Funktion in einem Satz",
+"html": "<p>Jedem x aus dem <b>Definitionsbereich D<sub>f</sub></b> wird <b>genau ein</b> y aus dem <b>Wertebereich W<sub>f</sub></b> zugeordnet: f: D<sub>f</sub> → W<sub>f</sub>, x ↦ y = f(x).</p><ul><li>x = <b>unabhängige</b> Variable (<b>Abszisse</b>, waagrecht)</li><li>y = <b>abhängige</b> Variable (<b>Ordinate</b>, senkrecht)</li><li>Beispiel Student → Note: Jeder Student hat genau eine Note. Mehrere dürfen dieselbe Note haben, und nicht jede Note muss vorkommen.</li></ul>"
+},
+{
+"h": "2. Lineare Funktion f(x) = ax + b",
+"html": "<div class='scroll'><table><tr><th>Teil</th><th>Bedeutung</th></tr><tr><td><b>a</b></td><td>Steigung: 1 nach rechts, dann a nach oben (Steigungsdreieck)</td></tr><tr><td><b>b</b></td><td>Schnittpunkt mit der y-Achse (0 | b)</td></tr><tr><td><b>Nullstelle</b></td><td>f(x) = 0 → <b>x = −b/a</b></td></tr><tr><td>b = 0</td><td>Gerade durch den Ursprung</td></tr><tr><td>a = 0</td><td>Parallele zur x-Achse im Abstand b</td></tr></table></div>"
+},
+{
+"h": "3. Geradengleichung aufstellen",
+"html": "<p><b>Punkt-Steigungsform</b> (ein Punkt P(x₁|y₁) und Steigung m):<br><b>y = m · (x − x₁) + y₁</b></p><p><b>2-Punkte-Form</b> (zwei Punkte P₁, P₂):<br><b>(y − y₁)/(x − x₁) = (y₂ − y₁)/(x₂ − x₁)</b>, d. h. erst <b>m = Δy/Δx</b>, dann in die Punkt-Steigungsform einsetzen.</p>"
+}
+],
+"beispiele": [
+{
+"h": "Skript-Aufgabe: P₁(−2|−3), P₂(4|3)",
+"html": "m = (3 − (−3)) / (4 − (−2)) = 6/6 = <b>1</b><br>y = 1 · (x + 2) − 3 = <b>x − 1</b>"
+},
+{
+"h": "Selbst probieren: P₁(1|2), P₂(3|8)",
+"html": "m = (8 − 2)/(3 − 1) = 3 → y = 3(x − 1) + 2 = <b>3x − 1</b> · Nullstelle: x = 1/3"
+}
+],
+"tipps": [
+"Vorzeichen bei negativen Koordinaten: x − (−2) = x + 2. Immer Klammern setzen.",
+"Probe: Beide Punkte in die fertige Gleichung einsetzen. Das dauert 20 Sekunden und sichert die Punkte."
+],
+"spick": [
+"Funktion: jedem x genau ein y · x = Abszisse (unabhängig), y = Ordinate (abhängig)",
+"f(x) = ax + b · a = Steigung · b = y-Achsenabschnitt · Nullstelle x = −b/a",
+"b = 0: durch den Ursprung · a = 0: waagrechte Gerade y = b",
+"m = (y₂ − y₁)/(x₂ − x₁) · y = m(x − x₁) + y₁"
+],
+"vok": [
+{
+"b": "Definitionsbereich Df",
+"d": "Alle x-Werte, die man einsetzen darf"
+},
+{
+"b": "Wertebereich Wf",
+"d": "Alle y-Werte, die die Funktion annimmt"
+},
+{
+"b": "Abszisse",
+"d": "x-Achse, unabhängige Variable"
+},
+{
+"b": "Ordinate",
+"d": "y-Achse, abhängige Variable"
+},
+{
+"b": "Steigung",
+"d": "Wie stark y wächst, wenn x um 1 wächst: m = Δy/Δx"
+},
+{
+"b": "Nullstelle",
+"d": "x-Wert mit f(x) = 0, Schnitt mit der x-Achse"
+}
+],
+"quiz": [
+{
+"id": "q1",
+"q": "Wann ist eine Zuordnung eine Funktion?",
+"o": [
+"Wenn jedem x genau ein y zugeordnet wird",
+"Wenn jedem y genau ein x zugeordnet wird",
+"Wenn jedes y mindestens einmal vorkommt",
+"Wenn die Zuordnung eine Gerade ist"
+],
+"a": 0,
+"why": "Eine Funktion ordnet jedem Element des Definitionsbereichs genau ein Element des Wertebereichs zu. Dass mehrere x dasselbe y haben, ist erlaubt.",
+"no": [
+"",
+"Das ist zu streng. Mehrere x dürfen dasselbe y haben (zwei Studenten mit Note 2,2).",
+"Nicht jede Note muss vorkommen.",
+"Auch Parabeln und Kurven sind Funktionen."
+],
+"ex": "Student → Note ist eine Funktion. Note → Student wäre keine, denn zur 2,2 gehören zwei Studenten.",
+"merk": "Jedes x hat genau ein y."
+},
+{
+"id": "q2",
+"q": "Wo liegt die Nullstelle von f(x) = 2x + 4?",
+"o": [
+"x = −2",
+"x = 2",
+"x = 4",
+"x = −4"
+],
+"a": 0,
+"why": "Setze 2x + 4 = 0, dann ist 2x = −4 und x = −2. Das entspricht der Formel x = −b/a = −4/2.",
+"no": [
+"",
+"Vorzeichenfehler: Es gilt −b/a, nicht b/a.",
+"4 ist der y-Achsenabschnitt b, nicht die Nullstelle.",
+"Es wurde vergessen, durch a = 2 zu teilen."
+],
+"ex": "Probe: f(−2) = 2·(−2) + 4 = 0 ✓",
+"merk": "Nullstelle: x = −b/a."
+},
+{
+"id": "q3",
+"q": "Was gibt b in f(x) = ax + b an?",
+"o": [
+"Den Schnittpunkt mit der y-Achse",
+"Die Steigung",
+"Die Nullstelle",
+"Den Definitionsbereich"
+],
+"a": 0,
+"why": "Für x = 0 ist f(0) = b. Die Gerade schneidet die y-Achse also im Punkt (0 | b).",
+"no": [
+"",
+"Die Steigung ist a.",
+"Die Nullstelle ist −b/a.",
+"Der Definitionsbereich ist bei linearen Funktionen ganz ℝ."
+],
+"ex": "f(x) = 3x − 1 schneidet die y-Achse bei −1.",
+"merk": "b = Startwert auf der y-Achse."
+},
+{
+"id": "q4",
+"q": "Welche Gerade geht durch P₁(1|2) und P₂(3|8)?",
+"o": [
+"y = 3x − 1",
+"y = 3x + 2",
+"y = 6x − 4",
+"y = x/3 + 5/3"
+],
+"a": 0,
+"why": "m = (8 − 2)/(3 − 1) = 3. Punkt-Steigungsform: y = 3(x − 1) + 2 = 3x − 1.",
+"no": [
+"",
+"Wer y₁ = 2 direkt als b nimmt, vergisst das „− 3·1“ aus der Klammer.",
+"Es wurde 6 als Steigung genommen, also Δy nicht durch Δx geteilt.",
+"Kehrwert der Steigung: Δx/Δy statt Δy/Δx."
+],
+"ex": "Probe: 3·1 − 1 = 2 ✓ und 3·3 − 1 = 8 ✓",
+"merk": "Erst m = Δy/Δx, dann y = m(x − x₁) + y₁."
+},
+{
+"id": "q5",
+"q": "Was ist der Graph von f(x) = 5 (also a = 0)?",
+"o": [
+"Eine Parallele zur x-Achse im Abstand 5",
+"Eine Gerade durch den Ursprung",
+"Eine senkrechte Gerade bei x = 5",
+"Eine Gerade mit Steigung 5"
+],
+"a": 0,
+"why": "Mit a = 0 gibt es keine Steigung. Jeder x-Wert ergibt y = 5, also eine waagrechte Gerade.",
+"no": [
+"",
+"Durch den Ursprung gehen Geraden mit b = 0.",
+"Eine senkrechte Gerade x = 5 ist gar keine Funktion: Ein x hätte unendlich viele y.",
+"Die Steigung ist 0, nicht 5."
+],
+"ex": "Fixkosten K(x) = 1.000 € sind eine waagrechte Gerade: Egal wie viel du produzierst, sie bleiben gleich.",
+"merk": "a = 0 → waagrecht, b = 0 → durch den Ursprung."
+},
+{
+"id": "q6",
+"q": "Gerade mit Steigung m = −2 durch P(1|5)?",
+"o": [
+"y = −2x + 7",
+"y = −2x + 3",
+"y = −2x + 5",
+"y = 2x + 3"
+],
+"a": 0,
+"why": "y = −2(x − 1) + 5 = −2x + 2 + 5 = −2x + 7.",
+"no": [
+"",
+"Vorzeichenfehler beim Ausmultiplizieren: −2·(−1) = +2, nicht −2.",
+"Hier wurde y₁ direkt als b übernommen.",
+"Das Vorzeichen der Steigung ging verloren."
+],
+"ex": "Probe: −2·1 + 7 = 5 ✓",
+"merk": "Minus mal Minus beim Ausklammern beachten."
+},
+{
+"id": "q7",
+"q": "Wie heißt die x-Achse (unabhängige Variable) fachlich?",
+"o": [
+"Abszisse",
+"Ordinate",
+"Wertebereich",
+"Steigung"
+],
+"a": 0,
+"why": "Die waagrechte x-Achse heißt Abszisse. Auf ihr liegt die unabhängige Variable.",
+"no": [
+"",
+"Die Ordinate ist die senkrechte y-Achse.",
+"Der Wertebereich ist die Menge aller y-Werte.",
+"Die Steigung ist eine Eigenschaft der Geraden, keine Achse."
+],
+"ex": "Bei einer Kostenfunktion K(x) steht die Menge x auf der Abszisse und die Kosten auf der Ordinate.",
+"merk": "Abszisse = waagrecht (x), Ordinate = senkrecht (y), in alphabetischer Reihenfolge wie x und y."
+},
+{
+"id": "q8",
+"q": "Zwei Studenten haben dieselbe Note 2,2. Ist „Student → Note“ trotzdem eine Funktion?",
+"o": [
+"Ja, mehrere x dürfen dasselbe y haben",
+"Nein, jede Note darf nur einmal vorkommen",
+"Nein, weil nicht jede Note erreicht wurde",
+"Nur wenn die Noten sortiert sind"
+],
+"a": 0,
+"why": "Entscheidend ist nur, dass jeder Student genau eine Note hat. Gleiche Noten bei mehreren Studenten sind erlaubt.",
+"no": [
+"",
+"Das verlangt die Definition nicht.",
+"Nicht jedes Element der Zielmenge muss getroffen werden.",
+"Die Reihenfolge spielt keine Rolle."
+],
+"ex": "f(x) = x² ist auch eine Funktion, obwohl f(2) = f(−2) = 4.",
+"merk": "Pro x genau ein y, pro y beliebig viele x."
+}
+]
+}
