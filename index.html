@@ -313,79 +313,95 @@ const dayKind = s => {
 /* =====================================================================
    LERNPLAN-GENERATOR (deterministisch – gleiche Blöcke auf jedem Gerät)
    ===================================================================== */
-function buildPlan(){
-  const days = range(PLAN_START, '2027-01-24');
-  const exams = EXAMS.slice().sort((a,b)=>a.date<b.date?-1:1);
-  // Slots anlegen
-  const slots = [];
-  days.forEach(d => { for(let i=0;i<capacity(d);i++) slots.push({date:d, subj:null}); });
-  // Tag vor der Klausur gehört dem Fach (Englisch: nur halber Tag)
-  exams.forEach(e => {
-    const prev = addDays(e.date,-1);
-    const ds = slots.filter(x=>x.date===prev && !x.subj);
-    const n = e.subj==='eng' ? Math.min(4, ds.length) : ds.length;
-    ds.slice(0,n).forEach(x=>x.subj=e.subj);
-  });
-  // Ziele nach Gewicht (Schwierigkeit)
-  const subs = exams.map(e=>e.subj);
-  const W = subs.reduce((a,s)=>a+SUBJECTS[s].weight,0);
-  const free = slots.filter(x=>!x.subj).length + slots.filter(x=>x.subj).length;
-  const target = {}; subs.forEach(s=> target[s] = SUBJECTS[s].weight/W*free);
-  const rem = {}; subs.forEach(s=> rem[s] = target[s] - slots.filter(x=>x.subj===s).length);
-  // freie Slots je Fach bis zum Vortag der Klausur zählen
-  const freeIdx = slots.map((x,i)=>x.subj?null:i).filter(i=>i!==null);
-  const deadline = {}; subs.forEach(s=> deadline[s] = examOf(s).date);
-  let perDay = {}; const lastDay = {};
-  freeIdx.forEach((idx,k) => {
-    const slot = slots[idx];
-    if (!perDay[slot.date]) perDay = {[slot.date]:{}};
-    const cands = subs.filter(s => deadline[s] > slot.date);
-    if (!cands.length) return;
-    let best=null, bestScore=-Infinity;
-    cands.forEach(s => {
-      let avail = 0;
-      for (let j=k; j<freeIdx.length && slots[freeIdx[j]].date < deadline[s]; j++) avail++;
-      const used = perDay[slot.date][s]||0;
-      const since = lastDay[s] ? diffDays(lastDay[s], slot.date) : 6;   // kein Fach soll lange liegen bleiben
-      const score = (rem[s] / Math.max(1,avail)) / (1 + 0.7*used) + 0.035*Math.min(since,8)*(used?0:1) - (rem[s]<=0 ? 1 : 0);
-      if (score>bestScore || (score===bestScore && deadline[s]<deadline[best])) { best=s; bestScore=score; }
-    });
-    slot.subj = best; rem[best]--; perDay[slot.date][best]=(perDay[slot.date][best]||0)+1; lastDay[best]=slot.date;
-  });
-  // Blöcke je Fach durchnummerieren und Inhalte zuweisen
-  const order = {klr:0, recht:1, ebwl:2, eng:3, mathe:4, soft:5};
-  const blocks = [];
-  subs.forEach(s => {
-    const mine = slots.filter(x=>x.subj===s);
-    const titles = blockTitles(s, mine.length);
-    mine.forEach((x,i) => blocks.push({id:`${s}-${i+1}`, subj:s, date:x.date, title:titles[i].t, kind:titles[i].k}));
-  });
-  // Hausarbeit Soft Skills nach den Klausuren
-  const sd = range('2027-01-27', PLAN_END); let n=0;
-  const softSlots=[]; sd.forEach(d=>{ for(let i=0;i<capacity(d);i++) softSlots.push(d); });
-  softSlots.forEach((d,i) => { const st = SOFT_STEPS[Math.min(SOFT_STEPS.length-1, Math.floor(i*SOFT_STEPS.length/softSlots.length))];
-    blocks.push({id:`soft-${++n}`, subj:'soft', date:d, title:st, kind:'Hausarbeit'}); });
-  blocks.sort((a,b)=> a.date<b.date?-1: a.date>b.date?1: (order[a.subj]-order[b.subj]) || (parseInt(a.id.split('-')[1])-parseInt(b.id.split('-')[1])));
-  return blocks;
-}
-function blockTitles(s, N){
-  const T = TOPICS[s].map(x=>x.replace(/^!/,''));
-  const learn = []; TOPICS[s].forEach(raw => { const t = raw.replace(/^!/,''); learn.push({k:'Lernen', t}); if (raw[0]==='!') learn.push({k:'Vertiefen', t}); });
+/* Termine pro Thema: nb = frühestens ab, due = fertig erarbeitet bis.
+   Ohne Eintrag gilt: bis zum Tag vor der Klausur. */
+const PHASES = {
+  ebwl: {abwlLearnDue:'2026-12-23', bfFrom:'2026-12-09', bfLearnDue:'2027-01-03'}
+};
+const TOPIC_DATES = {   // eigene Termine, z. B. aus deinem Mathe-Plan: 'Thema': {due:'2027-01-05', nb:'2026-12-10'}
+  mathe:{}, klr:{}, recht:{}, eng:{}
+};
+const EXTRA_TASKS = {   // verteilte Wiederholung (spaced repetition)
+  ebwl:[
+    {k:'Wiederholen', t:'ABWL-Wiederholung 1: Kapitel 1–6', nb:'2026-12-16', due:'2026-12-23'},
+    {k:'Wiederholen', t:'ABWL-Wiederholung 2: Kapitel 1–6', nb:'2027-01-01', due:'2027-01-08'},
+    {k:'Wiederholen', t:'ABWL-Wiederholung 2: Kapitel 7–12', nb:'2027-01-01', due:'2027-01-08'},
+    {k:'Wiederholen', t:'ABWL-Wiederholung 3: alle Kapitel, Multiple Choice & Lückentexte', nb:'2027-01-12', due:'2027-01-17'}
+  ]
+};
+function taskList(s, N){
+  const raw = TOPICS[s], exam = examOf(s).date, last = addDays(exam,-1), P = PHASES[s]||{}, TD = TOPIC_DATES[s]||{};
+  const dates = t => {
+    if (s==='ebwl') return t.startsWith('ABWL') ? {due:P.abwlLearnDue, nb:null} : {due:P.bfLearnDue, nb:P.bfFrom};
+    return {due:(TD[t]&&TD[t].due)||addDays(exam,-7), nb:(TD[t]&&TD[t].nb)||null};   // Stoff spätestens eine Woche vor der Klausur einmal durch
+  };
+  const learn = [];
+  raw.forEach((r,i) => { const t=r.replace(/^!/,''), d=dates(t);
+    learn.push({k:'Lernen', t, ...d, o:i}); if (r[0]==='!') learn.push({k:'Vertiefen', t, ...d, o:i+0.5}); });
   const FIN = {
     eng: [{k:'Probeklausur', t:'Probeklausur unter Zeitdruck'},{k:'Wiederholen', t:'Fehler & Vokabeln wiederholen'},{k:'Generalprobe', t:'Spickzettel durchgehen'}],
     ebwl:[{k:'Altklausur', t:'OLAT-Probeklausur ABWL + Buchführung (120 min)'},{k:'Wiederholen', t:'Fehler aus der Probeklausur nacharbeiten'},{k:'Altklausur', t:'Buchungssätze-Training unter Zeitdruck'},{k:'Wiederholen', t:'ABWL-Begriffe: Multiple Choice & Lückentexte'},{k:'Wiederholen', t:'Schwache Themen gezielt wiederholen'},{k:'Generalprobe', t:'Spickzettel & Merksätze, früh schlafen'}],
     mathe:[{k:'Altklausur', t:'Altklausur WS 23/24 (60 min)'},{k:'Wiederholen', t:'Fehler aus Altklausur WS 23/24 nacharbeiten'},{k:'Altklausur', t:'Altklausur SS 24/25 (60 min)'},{k:'Wiederholen', t:'Fehler nacharbeiten & Formelsammlung prüfen'},{k:'Altklausur', t:'Probeklausur unter Zeitdruck'},{k:'Generalprobe', t:'Spickzettel & Taschenrechner checken, früh schlafen'}]
   };
-  const fin = FIN[s] || [{k:'Altklausur', t:'Altklausur 1 unter Zeitdruck'},{k:'Wiederholen', t:'Fehler aus Altklausur 1 nacharbeiten'},{k:'Altklausur', t:'Altklausur 2 unter Zeitdruck'},{k:'Wiederholen', t:'Fehler nacharbeiten'},{k:'Wiederholen', t:'Schwache Themen gezielt wiederholen'},{k:'Generalprobe', t:'Spickzettel & Merksätze, früh schlafen'}];
-  let L = learn.slice(), F = fin.slice();
-  if (L.length + F.length > N) { // kürzen: erst Vertiefen, dann Abschluss
-    while (L.length + F.length > N && L.some(x=>x.k==='Vertiefen')) L.splice(L.map(x=>x.k).lastIndexOf('Vertiefen'),1);
-    while (L.length + F.length > N && F.length>2) F.splice(1,1);
-    while (L.length + F.length > N) L.pop();
-  }
-  const mid = []; let i=0;
-  while (L.length + mid.length + F.length < N) { const t = T[i % T.length]; mid.push({k:'Üben', t:'Aufgaben: '+t}); i++; }
-  return L.concat(mid, F);
+  let F = (FIN[s] || [{k:'Altklausur', t:'Altklausur 1 unter Zeitdruck'},{k:'Wiederholen', t:'Fehler aus Altklausur 1 nacharbeiten'},{k:'Altklausur', t:'Altklausur 2 unter Zeitdruck'},{k:'Wiederholen', t:'Fehler nacharbeiten'},{k:'Wiederholen', t:'Schwache Themen gezielt wiederholen'},{k:'Generalprobe', t:'Spickzettel & Merksätze, früh schlafen'}])
+    .map((x,i,a)=>{ const first = i < Math.floor(a.length/2), gp = i===a.length-1;   // 1. Hälfte: 6–3 Tage vorher, Rest: 2–1 Tage vorher
+      return {...x, nb: gp ? last : addDays(exam, first ? -6 : -3), due: gp ? last : addDays(exam, first ? -3 : -1), o:1000+i}; });
+  let L = learn, X = (EXTRA_TASKS[s]||[]).map((x,i)=>({...x, o:500+i}));
+  while (L.length+X.length+F.length > N && L.some(x=>x.k==='Vertiefen')) L.splice(L.map(x=>x.k).lastIndexOf('Vertiefen'),1);
+  while (L.length+X.length+F.length > N && X.length) X.pop();
+  while (L.length+X.length+F.length > N && F.length>2) F.splice(1,1);
+  while (L.length+X.length+F.length > N) L.pop();
+  // Üben: Buchführung doppelt so oft wie ABWL (Buchungssätze brauchen Übung)
+  let cyc = raw.map(r=>r.replace(/^!/,''));
+  if (s==='ebwl') { const bf=cyc.filter(t=>t.startsWith('BF')), ab=cyc.filter(t=>t.startsWith('ABWL')); cyc=[]; bf.forEach((t,i)=>{ cyc.push(t); if(i%2) cyc.push(ab[(i-1)/2]); }); }
+  const mid=[]; let i=0;
+  while (L.length+X.length+mid.length+F.length < N) { const t=cyc[i%cyc.length], d=dates(t);
+    mid.push({k:'Üben', t:'Aufgaben: '+t, due:addDays(exam,-4), nb: d.nb && d.nb>addDays(d.due,-7) ? d.nb : (d.nb||null), o:100+i}); i++; }
+  return L.concat(X, mid, F);
+}
+const slug = x => x.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ß/g,'ss').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60);
+function buildPlan(){
+  const days = range(PLAN_START, '2027-01-24');
+  const exams = EXAMS.slice().sort((a,b)=>a.date<b.date?-1:1), subs = exams.map(e=>e.subj);
+  const slots = []; days.forEach(d => { for(let i=0;i<capacity(d);i++) slots.push({date:d, subj:null, ded:null}); });
+  exams.forEach(e => { const ds = slots.filter(x=>x.date===addDays(e.date,-1)); ds.slice(0, e.subj==='eng'?4:ds.length).forEach(x=>x.ded=e.subj); });
+  // Anzahl Blöcke je Fach nach Gewicht (größter Rest)
+  const W = subs.reduce((a,s)=>a+SUBJECTS[s].weight,0), N={}, fr=[];
+  subs.forEach(s=>{ const v=SUBJECTS[s].weight/W*slots.length; N[s]=Math.floor(v); fr.push([v-N[s],s]); });
+  let left = slots.length - subs.reduce((a,s)=>a+N[s],0); fr.sort((a,b)=>b[0]-a[0]).forEach(([,s])=>{ if(left>0){N[s]++;left--;} });
+  const tasks = {}; subs.forEach(s=> tasks[s]=taskList(s, N[s]));
+  const lastIdx = {}; slots.forEach((x,i)=>lastIdx[x.date]=i);
+  const upTo = d => { if (d>=days[days.length-1]) return slots.length-1; let dd=d; while(!(dd in lastIdx) && dd>=PLAN_START) dd=addDays(dd,-1); return dd in lastIdx ? lastIdx[dd] : -1; };
+  const cmp = (a,b) => (a.due<b.due?-1:a.due>b.due?1:0) || ((b.nb||'')<(a.nb||'')?-1:(b.nb||'')>(a.nb||'')?1:0) || a.o-b.o;
+  const eligible = (s,date) => tasks[s].filter(t=>!t.nb || t.nb<=date);
+  const urgency = (s,k) => { const ts = tasks[s].slice().sort(cmp); let best=0;
+    ts.forEach((t,i)=>{ const av = Math.max(1, upTo(t.due)-k+1); best=Math.max(best,(i+1)/av); }); return best; };
+  const out=[]; let perDay={}, lastDay={};
+  slots.forEach((slot,k) => {
+    if (!perDay[slot.date]) perDay={[slot.date]:{}};
+    let s = slot.ded && eligible(slot.ded,slot.date).length ? slot.ded : null;
+    if (!s) {
+      let bestScore=-Infinity;
+      subs.forEach(c => {
+        if (examOf(c).date<=slot.date || !eligible(c,slot.date).length) return;
+        const used=perDay[slot.date][c]||0, since=lastDay[c]?diffDays(lastDay[c],slot.date):6;
+        const sc = urgency(c,k)/(1+0.7*used) + 0.035*Math.min(since,8)*(used?0:1);
+        if (sc>bestScore) { bestScore=sc; s=c; }
+      });
+    }
+    if (!s) return;
+    const t = eligible(s,slot.date).sort(cmp)[0];
+    tasks[s].splice(tasks[s].indexOf(t),1);
+    out.push({subj:s, date:slot.date, title:t.t, kind:t.k, o:t.o});
+    perDay[slot.date][s]=(perDay[slot.date][s]||0)+1; lastDay[s]=slot.date;
+  });
+  subs.forEach(s => tasks[s].filter(t=>t.k!=='Üben').forEach(t => out.push({subj:s, date: t.due<'2027-01-25'?t.due:addDays(examOf(s).date,-1), title:t.t, kind:t.k, o:t.o})));
+  // Hausarbeit Soft Skills nach den Klausuren
+  const softSlots=[]; range('2027-01-27', PLAN_END).forEach(d=>{ for(let i=0;i<capacity(d);i++) softSlots.push(d); });
+  softSlots.forEach((d,i) => out.push({subj:'soft', date:d, kind:'Hausarbeit', o:i, title: SOFT_STEPS[Math.min(SOFT_STEPS.length-1, Math.floor(i*SOFT_STEPS.length/softSlots.length))]}));
+  const order = {klr:0, recht:1, ebwl:2, eng:3, mathe:4, soft:5}, seen={};
+  out.sort((a,b)=> a.date<b.date?-1: a.date>b.date?1: (order[a.subj]-order[b.subj]) || a.o-b.o);
+  return out.map(b => { let id=`${b.subj}-${slug(b.kind)}-${slug(b.title)}`; seen[id]=(seen[id]||0)+1; if (seen[id]>1) id+='-'+seen[id]; const {o, ...r}=b; return {id, ...r}; });
 }
 // CORE-END
 
